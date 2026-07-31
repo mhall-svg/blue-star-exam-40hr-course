@@ -1,0 +1,1766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Florida Unarmed Security Officer — Final Examination (V4)</title>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Times+New+Roman&display=swap');
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Times New Roman',Times,serif;font-size:12pt;color:#000;background:#fff;max-width:850px;margin:0 auto;padding:20px;}
+  .cover{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;text-align:center;page-break-after:always;}
+  .logo-box{border:3px solid #1a3a5c;padding:20px 40px;margin-bottom:20px;display:inline-block;}
+  .logo-star{font-size:60pt;color:#1a3a5c;line-height:1;}
+  .logo-name{font-size:22pt;font-weight:bold;color:#1a3a5c;letter-spacing:4px;}
+  .logo-sub{font-size:11pt;color:#1a3a5c;letter-spacing:2px;}
+  .logo-state{font-size:10pt;color:#1a3a5c;letter-spacing:3px;margin-top:2px;}
+  .cover h1{font-size:18pt;font-weight:bold;margin:30px 0 10px;text-transform:uppercase;color:#1a3a5c;}
+  .cover h2{font-size:14pt;margin:0 0 14px;}
+  .cover .compliance{font-size:11pt;color:#444;margin-bottom:24px;}
+  .cover-fields{text-align:left;width:72%;margin-top:10px;}
+  .cover-fields .field{display:flex;align-items:flex-end;margin-bottom:14px;font-size:12pt;}
+  .cover-fields .label{min-width:130px;font-weight:bold;}
+  .cover-fields .field-input{flex:1;border:none;border-bottom:1px solid #000;outline:none;font-family:'Times New Roman',Times,serif;font-size:12pt;background:transparent;padding:0 4px;height:20px;}
+  .cover-info{border:2px solid #1a3a5c;padding:12px 20px;margin-top:24px;font-size:11pt;text-align:left;width:72%;}
+  .cover-info p{margin-bottom:6px;}
+  .cover-info b{color:#1a3a5c;}
+  .instructions{border:2px solid #000;padding:12px 16px;margin:20px 0;font-size:11pt;}
+  .instructions h3{text-align:center;margin-bottom:8px;font-size:12pt;}
+  .instructions ol{margin-left:20px;}
+  .instructions li{margin-bottom:4px;}
+  .chapter-header{background:#1a3a5c;color:#fff;padding:8px 14px;margin:28px 0 6px;font-size:13pt;font-weight:bold;}
+  .chapter-sub{color:#1a3a5c;font-size:11pt;font-style:italic;margin-bottom:12px;padding-left:4px;}
+  .question{margin-bottom:16px;padding:0 4px;}
+  .question .qnum{font-weight:bold;}
+  .question .qtext{display:inline;}
+  .options{margin-top:6px;margin-left:18px;}
+  .options label{display:block;margin-bottom:3px;cursor:pointer;}
+  .options label:hover{background:#f0f4f8;}
+  .submit-area{text-align:center;margin:30px 0;}
+  .submit-btn{background:#1a3a5c;color:#fff;border:none;padding:14px 40px;font-size:14pt;cursor:pointer;font-family:inherit;}
+  .submit-btn:hover{background:#2a5a8c;}
+  .footer{text-align:center;font-size:10pt;color:#555;margin-top:30px;border-top:1px solid #ccc;padding-top:12px;}
+  #confirmationBox{display:none;text-align:center;padding:40px 20px;border:3px solid #1a3a5c;margin:30px 0;}
+  #confirmationBox h2{color:#1a3a5c;margin-bottom:6px;}
+  .conf-score{font-size:28pt;font-weight:bold;color:#1a3a5c;margin:10px 0;}
+  .conf-pass{color:green;font-size:18pt;font-weight:bold;}
+  .conf-fail{color:#c00;font-size:18pt;font-weight:bold;}
+  @media print{
+    .submit-area,#confirmationBox{display:none!important;}
+    .cover{page-break-after:always;}
+    .chapter-header{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    input[type="radio"]{accent-color:#000;}
+  }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="logo-box">
+    <div class="logo-star">&#9733;</div>
+    <div class="logo-name">BLUE STAR</div>
+    <div class="logo-sub">SECURITY &amp; TRAINING</div>
+    <div class="logo-state">FLORIDA</div>
+  </div>
+  <h1>Florida Unarmed Security Officer<br>Final Examination</h1>
+  <h2>Class D License — 40-Hour Training Course</h2>
+  <div class="compliance">FDACS-P-01878 Compliant &nbsp;|&nbsp; Version 4</div>
+  <div class="cover-fields">
+    <div class="field"><span class="label">Student Name:</span><input class="field-input" type="text" id="cover-name"></div>
+    <div class="field"><span class="label">Date:</span><input class="field-input" type="text" id="cover-date"></div>
+    <div class="field"><span class="label">Instructor:</span><input class="field-input" type="text" id="cover-instructor"></div>
+    <div class="field"><span class="label">Class / Location:</span><input class="field-input" type="text" id="cover-location"></div>
+    <div class="field"><span class="label">Score:</span><input class="field-input" type="text" id="cover-score" readonly></div>
+  </div>
+  <div class="cover-info">
+    <p><b>Questions:</b> 170 multiple-choice (covers all 18 FDACS-required subject areas)</p>
+    <p><b>Time Allowed:</b> 2 hours</p>
+    <p><b>Passing Score:</b> 70% (119 of 170 correct)</p>
+    <p><b>Format:</b> Select the ONE best answer for each question — A, B, C, or D</p>
+  </div>
+</div>
+
+<div class="instructions">
+  <h3>EXAMINATION INSTRUCTIONS</h3>
+  <ol>
+    <li>This examination contains 170 multiple-choice questions covering all 18 FDACS-required subject areas.</li>
+    <li>Select the ONE best answer for each question by marking the letter (A, B, C, or D).</li>
+    <li>All questions must be answered. There is no penalty for guessing.</li>
+    <li>A score of 70% or higher (119 correct) is required to pass.</li>
+    <li>Time allowed: 2 hours. Do not open until instructed to do so.</li>
+    <li>No notes, textbooks, or electronic devices are permitted during the examination.</li>
+    <li>When you click "Submit and Grade Test," your score will be calculated and submitted to your instructor.</li>
+  </ol>
+</div>
+
+<form id="examForm" onsubmit="return false;">
+<div class="chapter-header">LEGAL ASPECTS OF PRIVATE SECURITY</div>
+<div class="chapter-sub">Q1–Q26 (26 questions)</div>
+<div class="question" id="q1">
+  <div class="qline"><span class="qnum">1.</span> <span class="qtext">According to the legislative intent of Chapter 493, why does Florida regulate the private security industry?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q1" value="A"> <span class="opttext"><b>A.</b> Because security officers are considered government employees</span></label>
+    <label><input type="radio" name="q1" value="B"> <span class="opttext"><b>B.</b> Because private security, private investigation, and recovery work are rapidly expanding fields</span></label>
+    <label><input type="radio" name="q1" value="C"> <span class="opttext"><b>C.</b> Because private security replaces public law enforcement</span></label>
+    <label><input type="radio" name="q1" value="D"> <span class="opttext"><b>D.</b> Because all security officers must be military veterans</span></label>
+  </div>
+</div>
+<div class="question" id="q2">
+  <div class="qline"><span class="qnum">2.</span> <span class="qtext">According to the Florida Legislature, what risk does an untrained security person pose?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q2" value="A"> <span class="opttext"><b>A.</b> They will automatically commit crimes</span></label>
+    <label><input type="radio" name="q2" value="B"> <span class="opttext"><b>B.</b> They lack the physical fitness required for the job</span></label>
+    <label><input type="radio" name="q2" value="C"> <span class="opttext"><b>C.</b> They can make unsafe or unlawful decisions</span></label>
+    <label><input type="radio" name="q2" value="D"> <span class="opttext"><b>D.</b> They are ineligible to obtain a state-issued ID card</span></label>
+  </div>
+</div>
+<div class="question" id="q3">
+  <div class="qline"><span class="qnum">3.</span> <span class="qtext">Under Chapter 493, the term &quot;Department&quot; refers to which Florida agency?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q3" value="A"> <span class="opttext"><b>A.</b> Florida Department of Law Enforcement</span></label>
+    <label><input type="radio" name="q3" value="B"> <span class="opttext"><b>B.</b> Florida Department of Business and Professional Regulation</span></label>
+    <label><input type="radio" name="q3" value="C"> <span class="opttext"><b>C.</b> Florida Department of Financial Services</span></label>
+    <label><input type="radio" name="q3" value="D"> <span class="opttext"><b>D.</b> Florida Department of Agriculture and Consumer Services (FDACS)</span></label>
+  </div>
+</div>
+<div class="question" id="q4">
+  <div class="qline"><span class="qnum">4.</span> <span class="qtext">Under Chapter 493, a &quot;licensee&quot; is defined as:</span></div>
+  <div class="options">
+    <label><input type="radio" name="q4" value="A"> <span class="opttext"><b>A.</b> Any person employed by a security agency</span></label>
+    <label><input type="radio" name="q4" value="B"> <span class="opttext"><b>B.</b> Any person licensed under Chapter 493</span></label>
+    <label><input type="radio" name="q4" value="C"> <span class="opttext"><b>C.</b> Any person who has completed firearms training</span></label>
+    <label><input type="radio" name="q4" value="D"> <span class="opttext"><b>D.</b> Any person working in a regulated industry</span></label>
+  </div>
+</div>
+<div class="question" id="q5">
+  <div class="qline"><span class="qnum">5.</span> <span class="qtext">Under Chapter 493, how is &quot;unarmed&quot; defined for a licensee while on duty?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q5" value="A"> <span class="opttext"><b>A.</b> No weapon of any kind may be carried on duty</span></label>
+    <label><input type="radio" name="q5" value="B"> <span class="opttext"><b>B.</b> Only non-lethal tools may be carried</span></label>
+    <label><input type="radio" name="q5" value="C"> <span class="opttext"><b>C.</b> No firearm shall be carried by the licensee while providing services regulated by Chapter 493</span></label>
+    <label><input type="radio" name="q5" value="D"> <span class="opttext"><b>D.</b> Only a concealed firearm may be carried with written authorization</span></label>
+  </div>
+</div>
+<div class="question" id="q6">
+  <div class="qline"><span class="qnum">6.</span> <span class="qtext">Under Chapter 493, a &quot;Manager&quot; is defined as:</span></div>
+  <div class="options">
+    <label><input type="radio" name="q6" value="A"> <span class="opttext"><b>A.</b> Any licensee who provides firearms instruction to Class G applicants</span></label>
+    <label><input type="radio" name="q6" value="B"> <span class="opttext"><b>B.</b> Any licensee who owns or operates a security agency</span></label>
+    <label><input type="radio" name="q6" value="C"> <span class="opttext"><b>C.</b> Any licensee who directs the activities of licensees at any agency or branch office</span></label>
+    <label><input type="radio" name="q6" value="D"> <span class="opttext"><b>D.</b> Any licensee who supervises non-licensed employees</span></label>
+  </div>
+</div>
+<div class="question" id="q7">
+  <div class="qline"><span class="qnum">7.</span> <span class="qtext">What minimum firearms training is required for a Class G (Statewide Firearm License) applicant?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q7" value="A"> <span class="opttext"><b>A.</b> 20 hours of range training only</span></label>
+    <label><input type="radio" name="q7" value="B"> <span class="opttext"><b>B.</b> 40 hours of classroom training only</span></label>
+    <label><input type="radio" name="q7" value="C"> <span class="opttext"><b>C.</b> 28 hours of range and classroom training taught and administered by a Class K (Firearms Instructor) licensee</span></label>
+    <label><input type="radio" name="q7" value="D"> <span class="opttext"><b>D.</b> 16 hours of range and 8 hours of classroom instruction</span></label>
+  </div>
+</div>
+<div class="question" id="q8">
+  <div class="qline"><span class="qnum">8.</span> <span class="qtext">For Class G firearms training, what is the maximum number of hours that may consist of range training?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q8" value="A"> <span class="opttext"><b>A.</b> 4 hours</span></label>
+    <label><input type="radio" name="q8" value="B"> <span class="opttext"><b>B.</b> 8 hours</span></label>
+    <label><input type="radio" name="q8" value="C"> <span class="opttext"><b>C.</b> 12 hours</span></label>
+    <label><input type="radio" name="q8" value="D"> <span class="opttext"><b>D.</b> 16 hours</span></label>
+  </div>
+</div>
+<div class="question" id="q9">
+  <div class="qline"><span class="qnum">9.</span> <span class="qtext">Under what condition may the Department waive the Class G firearms training requirement?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q9" value="A"> <span class="opttext"><b>A.</b> If the applicant has 10 years of security experience</span></label>
+    <label><input type="radio" name="q9" value="B"> <span class="opttext"><b>B.</b> If the applicant passes a written competency exam only</span></label>
+    <label><input type="radio" name="q9" value="C"> <span class="opttext"><b>C.</b> If the applicant completes 40 hours of unarmed security training first</span></label>
+    <label><input type="radio" name="q9" value="D"> <span class="opttext"><b>D.</b> If the applicant provides proof of current CJSTC certification as a law enforcement or correctional officer, or certification as a federal law enforcement officer</span></label>
+  </div>
+</div>
+<div class="question" id="q10">
+  <div class="qline"><span class="qnum">10.</span> <span class="qtext">Which of the following is a licensing disqualifier under Chapter 493 regarding driving violations?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q10" value="A"> <span class="opttext"><b>A.</b> Having one DUI conviction within the last 5 years</span></label>
+    <label><input type="radio" name="q10" value="B"> <span class="opttext"><b>B.</b> Having two or more convictions under s. 316.193 within the 3-year period immediately preceding the application date</span></label>
+    <label><input type="radio" name="q10" value="C"> <span class="opttext"><b>C.</b> Having any traffic violation regardless of when it occurred</span></label>
+    <label><input type="radio" name="q10" value="D"> <span class="opttext"><b>D.</b> Having a DUI conviction more than 10 years ago</span></label>
+  </div>
+</div>
+<div class="question" id="q11">
+  <div class="qline"><span class="qnum">11.</span> <span class="qtext">Where must a Class &quot;A,&quot; Class &quot;B,&quot; or Class &quot;R&quot; license be displayed?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q11" value="A"> <span class="opttext"><b>A.</b> In the private office of the agency manager only</span></label>
+    <label><input type="radio" name="q11" value="B"> <span class="opttext"><b>B.</b> Only at the main headquarters of the agency</span></label>
+    <label><input type="radio" name="q11" value="C"> <span class="opttext"><b>C.</b> Conspicuously at the licensed physical location</span></label>
+    <label><input type="radio" name="q11" value="D"> <span class="opttext"><b>D.</b> At the main entrance visible only to employees</span></label>
+  </div>
+</div>
+<div class="question" id="q12">
+  <div class="qline"><span class="qnum">12.</span> <span class="qtext">Under what condition does a Class &quot;G&quot; license remain in effect?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q12" value="A"> <span class="opttext"><b>A.</b> As long as the licensee renews it every two years</span></label>
+    <label><input type="radio" name="q12" value="B"> <span class="opttext"><b>B.</b> Until the licensee voluntarily surrenders the license</span></label>
+    <label><input type="radio" name="q12" value="C"> <span class="opttext"><b>C.</b> As long as the licensee maintains annual firearms qualifications only</span></label>
+    <label><input type="radio" name="q12" value="D"> <span class="opttext"><b>D.</b> Only during the period the applicant is employed as a Class C, CC, D, MA, MB, or M licensee</span></label>
+  </div>
+</div>
+<div class="question" id="q13">
+  <div class="qline"><span class="qnum">13.</span> <span class="qtext">Can a Florida Chapter 493 security license be transferred from one person to another?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q13" value="A"> <span class="opttext"><b>A.</b> Yes, with written approval from the Department</span></label>
+    <label><input type="radio" name="q13" value="B"> <span class="opttext"><b>B.</b> Yes, between immediate family members only</span></label>
+    <label><input type="radio" name="q13" value="C"> <span class="opttext"><b>C.</b> No license issued in any licensed classification is transferable from the original licensee to any other person</span></label>
+    <label><input type="radio" name="q13" value="D"> <span class="opttext"><b>D.</b> Yes, if the new licensee passes a background check</span></label>
+  </div>
+</div>
+<div class="question" id="q14">
+  <div class="qline"><span class="qnum">14.</span> <span class="qtext">What is the criminal penalty for a first violation of engaging in licensed security activity without holding the required license?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q14" value="A"> <span class="opttext"><b>A.</b> A civil infraction punishable by fine only</span></label>
+    <label><input type="radio" name="q14" value="B"> <span class="opttext"><b>B.</b> A misdemeanor of the second degree</span></label>
+    <label><input type="radio" name="q14" value="C"> <span class="opttext"><b>C.</b> A misdemeanor of the first degree</span></label>
+    <label><input type="radio" name="q14" value="D"> <span class="opttext"><b>D.</b> A felony of the third degree</span></label>
+  </div>
+</div>
+<div class="question" id="q15">
+  <div class="qline"><span class="qnum">15.</span> <span class="qtext">Under Chapter 776 of the Florida Statutes, when is the use of force, including deadly force, lawful?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q15" value="A"> <span class="opttext"><b>A.</b> When a licensed security officer determines force is appropriate</span></label>
+    <label><input type="radio" name="q15" value="B"> <span class="opttext"><b>B.</b> When a person is defending their personal property from theft</span></label>
+    <label><input type="radio" name="q15" value="C"> <span class="opttext"><b>C.</b> Only when a person reasonably believes it is necessary to prevent harm</span></label>
+    <label><input type="radio" name="q15" value="D"> <span class="opttext"><b>D.</b> When a person feels threatened by any other individual</span></label>
+  </div>
+</div>
+<div class="question" id="q16">
+  <div class="qline"><span class="qnum">16.</span> <span class="qtext">What legal protection does Chapter 776 provide when force is used lawfully?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q16" value="A"> <span class="opttext"><b>A.</b> Protection from disciplinary action by the employer</span></label>
+    <label><input type="radio" name="q16" value="B"> <span class="opttext"><b>B.</b> Immunity from criminal prosecution and civil liability</span></label>
+    <label><input type="radio" name="q16" value="C"> <span class="opttext"><b>C.</b> Automatic justification regardless of circumstances</span></label>
+    <label><input type="radio" name="q16" value="D"> <span class="opttext"><b>D.</b> Protection from license suspension by FDACS</span></label>
+  </div>
+</div>
+<div class="question" id="q17">
+  <div class="qline"><span class="qnum">17.</span> <span class="qtext">Under what circumstance may deadly force be considered reasonable?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q17" value="A"> <span class="opttext"><b>A.</b> When a suspect refuses to comply with verbal commands</span></label>
+    <label><input type="radio" name="q17" value="B"> <span class="opttext"><b>B.</b> When a security officer believes their equipment is being stolen</span></label>
+    <label><input type="radio" name="q17" value="C"> <span class="opttext"><b>C.</b> When a suspect is fleeing the scene of a crime</span></label>
+    <label><input type="radio" name="q17" value="D"> <span class="opttext"><b>D.</b> Only when the defender reasonably believes there is an imminent threat of death or great bodily harm</span></label>
+  </div>
+</div>
+<div class="question" id="q18">
+  <div class="qline"><span class="qnum">18.</span> <span class="qtext">What is the primary responsibility of private security at an incident scene?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q18" value="A"> <span class="opttext"><b>A.</b> To investigate the crime and identify the perpetrator</span></label>
+    <label><input type="radio" name="q18" value="B"> <span class="opttext"><b>B.</b> To interview witnesses and compile a report immediately</span></label>
+    <label><input type="radio" name="q18" value="C"> <span class="opttext"><b>C.</b> To protect the scene and prevent anyone from touching, moving, or disturbing anything that could be evidence</span></label>
+    <label><input type="radio" name="q18" value="D"> <span class="opttext"><b>D.</b> To notify the media and document all findings</span></label>
+  </div>
+</div>
+<div class="question" id="q19">
+  <div class="qline"><span class="qnum">19.</span> <span class="qtext">What is the first method used to protect a crime or accident scene?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q19" value="A"> <span class="opttext"><b>A.</b> Interview all witnesses present</span></label>
+    <label><input type="radio" name="q19" value="B"> <span class="opttext"><b>B.</b> Call for law enforcement and stand aside</span></label>
+    <label><input type="radio" name="q19" value="C"> <span class="opttext"><b>C.</b> Document all evidence before anyone else arrives</span></label>
+    <label><input type="radio" name="q19" value="D"> <span class="opttext"><b>D.</b> Establish a perimeter around the scene to restrict access and prevent unauthorized individuals from entering</span></label>
+  </div>
+</div>
+<div class="question" id="q20">
+  <div class="qline"><span class="qnum">20.</span> <span class="qtext">Which of the following is included in a chain of custody record?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q20" value="A"> <span class="opttext"><b>A.</b> Only the name of the arresting officer and case number</span></label>
+    <label><input type="radio" name="q20" value="B"> <span class="opttext"><b>B.</b> Who obtained the evidence, where and when it was obtained, how it was transported and stored, and who had access to it</span></label>
+    <label><input type="radio" name="q20" value="C"> <span class="opttext"><b>C.</b> The estimated value of all stolen property</span></label>
+    <label><input type="radio" name="q20" value="D"> <span class="opttext"><b>D.</b> The names of all witnesses who refused to cooperate</span></label>
+  </div>
+</div>
+<div class="question" id="q21">
+  <div class="qline"><span class="qnum">21.</span> <span class="qtext">What can happen if the chain of custody is broken or compromised?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q21" value="A"> <span class="opttext"><b>A.</b> The suspect will automatically be found not guilty</span></label>
+    <label><input type="radio" name="q21" value="B"> <span class="opttext"><b>B.</b> The case will be dismissed without the possibility of appeal</span></label>
+    <label><input type="radio" name="q21" value="C"> <span class="opttext"><b>C.</b> Evidence may be deemed inadmissible</span></label>
+    <label><input type="radio" name="q21" value="D"> <span class="opttext"><b>D.</b> The security officer will be held personally liable</span></label>
+  </div>
+</div>
+<div class="question" id="q22">
+  <div class="qline"><span class="qnum">22.</span> <span class="qtext">According to the manual, what are criminal law and civil law?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q22" value="A"> <span class="opttext"><b>A.</b> Two forms of the same legal proceeding handled in the same court</span></label>
+    <label><input type="radio" name="q22" value="B"> <span class="opttext"><b>B.</b> Two distinct branches of the legal system that serve different purposes and follow different procedures</span></label>
+    <label><input type="radio" name="q22" value="C"> <span class="opttext"><b>C.</b> Two names for the same type of court proceeding</span></label>
+    <label><input type="radio" name="q22" value="D"> <span class="opttext"><b>D.</b> Two types of security licensing procedures</span></label>
+  </div>
+</div>
+<div class="question" id="q23">
+  <div class="qline"><span class="qnum">23.</span> <span class="qtext">What does &quot;courtroom demeanor&quot; refer to?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q23" value="A"> <span class="opttext"><b>A.</b> The formal dress code required in all Florida courtrooms</span></label>
+    <label><input type="radio" name="q23" value="B"> <span class="opttext"><b>B.</b> The instructions given by a judge to the jury</span></label>
+    <label><input type="radio" name="q23" value="C"> <span class="opttext"><b>C.</b> The behavior, attitude, and overall demeanor of a person in a courtroom or legal proceeding</span></label>
+    <label><input type="radio" name="q23" value="D"> <span class="opttext"><b>D.</b> The procedural rules governing witness examination</span></label>
+  </div>
+</div>
+<div class="question" id="q24">
+  <div class="qline"><span class="qnum">24.</span> <span class="qtext">How does the manual describe the relationship between EEO and diversity?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q24" value="A"> <span class="opttext"><b>A.</b> EEO refers only to hiring while diversity refers to training programs</span></label>
+    <label><input type="radio" name="q24" value="B"> <span class="opttext"><b>B.</b> EEO and diversity are opposing workplace philosophies</span></label>
+    <label><input type="radio" name="q24" value="C"> <span class="opttext"><b>C.</b> Equal employment opportunity (EEO) and diversity are closely related workplace concepts</span></label>
+    <label><input type="radio" name="q24" value="D"> <span class="opttext"><b>D.</b> EEO applies only to federal employers</span></label>
+  </div>
+</div>
+<div class="question" id="q25">
+  <div class="qline"><span class="qnum">25.</span> <span class="qtext">What does s. 493.6124 prohibit security licensees from using to identify themselves?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q25" value="A"> <span class="opttext"><b>A.</b> Any seal, badge, or logo without employer approval</span></label>
+    <label><input type="radio" name="q25" value="B"> <span class="opttext"><b>B.</b> Any uniform similar in color to a law enforcement uniform</span></label>
+    <label><input type="radio" name="q25" value="C"> <span class="opttext"><b>C.</b> Any facsimile reproduction or pictorial portion of the Great Seal of the State of Florida on items used to identify themselves in regulated activities</span></label>
+    <label><input type="radio" name="q25" value="D"> <span class="opttext"><b>D.</b> Their license number on any public-facing advertisement</span></label>
+  </div>
+</div>
+<div class="question" id="q26">
+  <div class="qline"><span class="qnum">26.</span> <span class="qtext">Under Chapter 493, which of the following is required of a Class &quot;D&quot; licensee?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q26" value="A"> <span class="opttext"><b>A.</b> The licensee must be sponsored by a Class M manager</span></label>
+    <label><input type="radio" name="q26" value="B"> <span class="opttext"><b>B.</b> The licensee must own or be an employee of a Class B security agency or branch office</span></label>
+    <label><input type="radio" name="q26" value="C"> <span class="opttext"><b>C.</b> The licensee must hold a Class G license before obtaining a Class D</span></label>
+    <label><input type="radio" name="q26" value="D"> <span class="opttext"><b>D.</b> The licensee must complete 60 hours of training before working independently</span></label>
+  </div>
+</div>
+<div class="chapter-header">ROLE OF PRIVATE SECURITY OFFICERS</div>
+<div class="chapter-sub">Q27–Q35 (9 questions)</div>
+<div class="question" id="q27">
+  <div class="qline"><span class="qnum">27.</span> <span class="qtext">Which of the following best describes the role of private security?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q27" value="A"> <span class="opttext"><b>A.</b> Private security replaces public law enforcement in high-crime areas</span></label>
+    <label><input type="radio" name="q27" value="B"> <span class="opttext"><b>B.</b> Private security is primarily responsible for making arrests on private property</span></label>
+    <label><input type="radio" name="q27" value="C"> <span class="opttext"><b>C.</b> Private security protects an employer&#x27;s assets (including people, property, and data) and may assist with detecting crime and apprehending offenders when needed</span></label>
+    <label><input type="radio" name="q27" value="D"> <span class="opttext"><b>D.</b> Private security serves exclusively to protect financial institutions</span></label>
+  </div>
+</div>
+<div class="question" id="q28">
+  <div class="qline"><span class="qnum">28.</span> <span class="qtext">How is public security described in the manual?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q28" value="A"> <span class="opttext"><b>A.</b> Public security is privately owned and focused on protecting specific clients</span></label>
+    <label><input type="radio" name="q28" value="B"> <span class="opttext"><b>B.</b> Public security is government-regulated and focused on the welfare and safety of the public</span></label>
+    <label><input type="radio" name="q28" value="C"> <span class="opttext"><b>C.</b> Public security is an extension of private security companies</span></label>
+    <label><input type="radio" name="q28" value="D"> <span class="opttext"><b>D.</b> Public security operates independently of government oversight</span></label>
+  </div>
+</div>
+<div class="question" id="q29">
+  <div class="qline"><span class="qnum">29.</span> <span class="qtext">What is the relationship between private security and public law enforcement?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q29" value="A"> <span class="opttext"><b>A.</b> Private security fully replaces public law enforcement on private property</span></label>
+    <label><input type="radio" name="q29" value="B"> <span class="opttext"><b>B.</b> Private security and public law enforcement have no working relationship</span></label>
+    <label><input type="radio" name="q29" value="C"> <span class="opttext"><b>C.</b> Private security works as an accessory to public law enforcement, not a replacement</span></label>
+    <label><input type="radio" name="q29" value="D"> <span class="opttext"><b>D.</b> Public law enforcement reports to private security on commercial properties</span></label>
+  </div>
+</div>
+<div class="question" id="q30">
+  <div class="qline"><span class="qnum">30.</span> <span class="qtext">According to section 2.1.1, what is risk described as in security planning?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q30" value="A"> <span class="opttext"><b>A.</b> An unavoidable outcome that cannot be managed</span></label>
+    <label><input type="radio" name="q30" value="B"> <span class="opttext"><b>B.</b> A concept that applies only to physical threats</span></label>
+    <label><input type="radio" name="q30" value="C"> <span class="opttext"><b>C.</b> A risk assessment responsibility for law enforcement only</span></label>
+    <label><input type="radio" name="q30" value="D"> <span class="opttext"><b>D.</b> A key concept in asset protection and security planning</span></label>
+  </div>
+</div>
+<div class="question" id="q31">
+  <div class="qline"><span class="qnum">31.</span> <span class="qtext">According to section 2.1.2, what is security work built around?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q31" value="A"> <span class="opttext"><b>A.</b> Enforcing company policies and procedures</span></label>
+    <label><input type="radio" name="q31" value="B"> <span class="opttext"><b>B.</b> Protecting assets</span></label>
+    <label><input type="radio" name="q31" value="C"> <span class="opttext"><b>C.</b> Monitoring and recording employee behavior</span></label>
+    <label><input type="radio" name="q31" value="D"> <span class="opttext"><b>D.</b> Conducting criminal investigations</span></label>
+  </div>
+</div>
+<div class="question" id="q32">
+  <div class="qline"><span class="qnum">32.</span> <span class="qtext">How does the manual define a &quot;threat&quot; in the context of security?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q32" value="A"> <span class="opttext"><b>A.</b> Any act of physical violence directed at a security officer</span></label>
+    <label><input type="radio" name="q32" value="B"> <span class="opttext"><b>B.</b> Anything with the potential to cause harm, damage, or loss to an asset</span></label>
+    <label><input type="radio" name="q32" value="C"> <span class="opttext"><b>C.</b> Only external criminal activity targeting an organization</span></label>
+    <label><input type="radio" name="q32" value="D"> <span class="opttext"><b>D.</b> Any violation of company security policy</span></label>
+  </div>
+</div>
+<div class="question" id="q33">
+  <div class="qline"><span class="qnum">33.</span> <span class="qtext">In security planning, how are vulnerabilities defined?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q33" value="A"> <span class="opttext"><b>A.</b> Gaps in physical barriers such as fences and walls</span></label>
+    <label><input type="radio" name="q33" value="B"> <span class="opttext"><b>B.</b> Potential criminal actors in the surrounding area</span></label>
+    <label><input type="radio" name="q33" value="C"> <span class="opttext"><b>C.</b> Weaknesses that threats can exploit</span></label>
+    <label><input type="radio" name="q33" value="D"> <span class="opttext"><b>D.</b> Equipment failures that disrupt security operations</span></label>
+  </div>
+</div>
+<div class="question" id="q34">
+  <div class="qline"><span class="qnum">34.</span> <span class="qtext">What does an observe-and-report assignment require of security officers?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q34" value="A"> <span class="opttext"><b>A.</b> Officers must physically intervene when they witness suspicious activity</span></label>
+    <label><input type="radio" name="q34" value="B"> <span class="opttext"><b>B.</b> Officers are required to document only criminal incidents</span></label>
+    <label><input type="radio" name="q34" value="C"> <span class="opttext"><b>C.</b> Officers must follow strict directives to observe and report rather than physically intervene</span></label>
+    <label><input type="radio" name="q34" value="D"> <span class="opttext"><b>D.</b> Officers must call law enforcement before observing any suspicious activity</span></label>
+  </div>
+</div>
+<div class="question" id="q35">
+  <div class="qline"><span class="qnum">35.</span> <span class="qtext">According to the manual, what role do security policies, procedures, and post orders play in a security program?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q35" value="A"> <span class="opttext"><b>A.</b> They are optional documents used only at large facilities</span></label>
+    <label><input type="radio" name="q35" value="B"> <span class="opttext"><b>B.</b> They serve only as documentation for legal proceedings</span></label>
+    <label><input type="radio" name="q35" value="C"> <span class="opttext"><b>C.</b> They replace the need for trained security personnel</span></label>
+    <label><input type="radio" name="q35" value="D"> <span class="opttext"><b>D.</b> They are essential parts of a comprehensive security program</span></label>
+  </div>
+</div>
+<div class="chapter-header">SECURITY OFFICER CONDUCT</div>
+<div class="chapter-sub">Q36–Q48 (13 questions)</div>
+<div class="question" id="q36">
+  <div class="qline"><span class="qnum">36.</span> <span class="qtext">According to section 3.1, what are ethics and professionalism in the context of security work?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q36" value="A"> <span class="opttext"><b>A.</b> Optional standards that vary by employer</span></label>
+    <label><input type="radio" name="q36" value="B"> <span class="opttext"><b>B.</b> Critical components of any security program</span></label>
+    <label><input type="radio" name="q36" value="C"> <span class="opttext"><b>C.</b> Requirements only for armed security officers</span></label>
+    <label><input type="radio" name="q36" value="D"> <span class="opttext"><b>D.</b> Standards applicable only to management positions</span></label>
+  </div>
+</div>
+<div class="question" id="q37">
+  <div class="qline"><span class="qnum">37.</span> <span class="qtext">What does compliance require of security professionals?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q37" value="A"> <span class="opttext"><b>A.</b> Following only the post orders given by their immediate supervisor</span></label>
+    <label><input type="radio" name="q37" value="B"> <span class="opttext"><b>B.</b> Meeting minimum training requirements only</span></label>
+    <label><input type="radio" name="q37" value="C"> <span class="opttext"><b>C.</b> Completing annual firearms qualifications</span></label>
+    <label><input type="radio" name="q37" value="D"> <span class="opttext"><b>D.</b> Being familiar with local laws, state laws, federal laws, and company policies and procedures</span></label>
+  </div>
+</div>
+<div class="question" id="q38">
+  <div class="qline"><span class="qnum">38.</span> <span class="qtext">How is a code of ethics defined in the manual?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q38" value="A"> <span class="opttext"><b>A.</b> A list of disciplinary actions for misconduct</span></label>
+    <label><input type="radio" name="q38" value="B"> <span class="opttext"><b>B.</b> A set of guidelines and principles that provides a framework for ethical behavior in a profession or industry</span></label>
+    <label><input type="radio" name="q38" value="C"> <span class="opttext"><b>C.</b> A legal document required by Florida statute for all security companies</span></label>
+    <label><input type="radio" name="q38" value="D"> <span class="opttext"><b>D.</b> A training certification issued by FDACS</span></label>
+  </div>
+</div>
+<div class="question" id="q39">
+  <div class="qline"><span class="qnum">39.</span> <span class="qtext">What does &quot;duty of care&quot; require of security professionals?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q39" value="A"> <span class="opttext"><b>A.</b> Security professionals must carry liability insurance at all times</span></label>
+    <label><input type="radio" name="q39" value="B"> <span class="opttext"><b>B.</b> Security professionals must document all interactions with the public</span></label>
+    <label><input type="radio" name="q39" value="C"> <span class="opttext"><b>C.</b> Security professionals have a duty of care to protect people and property</span></label>
+    <label><input type="radio" name="q39" value="D"> <span class="opttext"><b>D.</b> Security professionals are required to assist law enforcement in all criminal investigations</span></label>
+  </div>
+</div>
+<div class="question" id="q40">
+  <div class="qline"><span class="qnum">40.</span> <span class="qtext">What does objectivity require of security professionals?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q40" value="A"> <span class="opttext"><b>A.</b> Treating clients and employers differently based on contract terms</span></label>
+    <label><input type="radio" name="q40" value="B"> <span class="opttext"><b>B.</b> Following only written post orders regardless of circumstances</span></label>
+    <label><input type="radio" name="q40" value="C"> <span class="opttext"><b>C.</b> Treating everyone fairly and equitably, not allowing background or circumstances to influence fair treatment</span></label>
+    <label><input type="radio" name="q40" value="D"> <span class="opttext"><b>D.</b> Applying different standards based on seriousness of the situation</span></label>
+  </div>
+</div>
+<div class="question" id="q41">
+  <div class="qline"><span class="qnum">41.</span> <span class="qtext">According to the manual, what can a positive and professional attitude accomplish for a security officer?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q41" value="A"> <span class="opttext"><b>A.</b> It guarantees promotion within the security industry</span></label>
+    <label><input type="radio" name="q41" value="B"> <span class="opttext"><b>B.</b> It eliminates the need for formal training requirements</span></label>
+    <label><input type="radio" name="q41" value="C"> <span class="opttext"><b>C.</b> It can establish trust and build confidence with clients and colleagues</span></label>
+    <label><input type="radio" name="q41" value="D"> <span class="opttext"><b>D.</b> It reduces the likelihood of physical confrontations on post</span></label>
+  </div>
+</div>
+<div class="question" id="q42">
+  <div class="qline"><span class="qnum">42.</span> <span class="qtext">Why is image important in the security profession according to the manual?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q42" value="A"> <span class="opttext"><b>A.</b> A positive image is required by Florida statute for all Class D officers</span></label>
+    <label><input type="radio" name="q42" value="B"> <span class="opttext"><b>B.</b> Image determines the salary rate for security professionals</span></label>
+    <label><input type="radio" name="q42" value="C"> <span class="opttext"><b>C.</b> A positive image can help attract clients and qualified individuals to the profession</span></label>
+    <label><input type="radio" name="q42" value="D"> <span class="opttext"><b>D.</b> Image is only important for supervisory-level positions</span></label>
+  </div>
+</div>
+<div class="question" id="q43">
+  <div class="qline"><span class="qnum">43.</span> <span class="qtext">According to section 3.6.2, whose responsibility is it to support an inclusive and diverse workplace culture?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q43" value="A"> <span class="opttext"><b>A.</b> Only managers and supervisors are responsible</span></label>
+    <label><input type="radio" name="q43" value="B"> <span class="opttext"><b>B.</b> The human resources department exclusively</span></label>
+    <label><input type="radio" name="q43" value="C"> <span class="opttext"><b>C.</b> Security guards share responsibility for supporting the organization&#x27;s inclusive and diverse culture</span></label>
+    <label><input type="radio" name="q43" value="D"> <span class="opttext"><b>D.</b> Only the organization&#x27;s legal department</span></label>
+  </div>
+</div>
+<div class="question" id="q44">
+  <div class="qline"><span class="qnum">44.</span> <span class="qtext">Why is it important for security professionals to maintain readiness during shift work?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q44" value="A"> <span class="opttext"><b>A.</b> To qualify for overtime compensation under Florida law</span></label>
+    <label><input type="radio" name="q44" value="B"> <span class="opttext"><b>B.</b> To satisfy minimum training hours required annually</span></label>
+    <label><input type="radio" name="q44" value="C"> <span class="opttext"><b>C.</b> To demonstrate compliance with FDACS licensing requirements</span></label>
+    <label><input type="radio" name="q44" value="D"> <span class="opttext"><b>D.</b> To maintain readiness, which supports safety and security in the work environment</span></label>
+  </div>
+</div>
+<div class="question" id="q45">
+  <div class="qline"><span class="qnum">45.</span> <span class="qtext">How does private-sector security management compare to public-sector management according to the manual?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q45" value="A"> <span class="opttext"><b>A.</b> Private-sector security management follows the same procedures as public-sector management</span></label>
+    <label><input type="radio" name="q45" value="B"> <span class="opttext"><b>B.</b> Public-sector management is always more effective than private-sector management</span></label>
+    <label><input type="radio" name="q45" value="C"> <span class="opttext"><b>C.</b> Effective management of security in the private sector can be extremely different from public-sector management</span></label>
+    <label><input type="radio" name="q45" value="D"> <span class="opttext"><b>D.</b> Private-sector security management is regulated by the same government standards</span></label>
+  </div>
+</div>
+<div class="question" id="q46">
+  <div class="qline"><span class="qnum">46.</span> <span class="qtext">According to section 3.1.1 (Conduct and Behavior), what must security professionals be skilled in?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q46" value="A"> <span class="opttext"><b>A.</b> Only the use of physical force to control situations</span></label>
+    <label><input type="radio" name="q46" value="B"> <span class="opttext"><b>B.</b> Negotiating labor contracts with clients</span></label>
+    <label><input type="radio" name="q46" value="C"> <span class="opttext"><b>C.</b> Security professionals must be skilled in conflict resolution and de-escalation techniques</span></label>
+    <label><input type="radio" name="q46" value="D"> <span class="opttext"><b>D.</b> Operating surveillance equipment in low-light conditions</span></label>
+  </div>
+</div>
+<div class="question" id="q47">
+  <div class="qline"><span class="qnum">47.</span> <span class="qtext">How does section 3.1.4 describe the role of clarity in effective assertiveness?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q47" value="A"> <span class="opttext"><b>A.</b> Speaking loudly enough to be heard across an entire facility</span></label>
+    <label><input type="radio" name="q47" value="B"> <span class="opttext"><b>B.</b> Using technical jargon to demonstrate professional expertise</span></label>
+    <label><input type="radio" name="q47" value="C"> <span class="opttext"><b>C.</b> Effective assertiveness involves communicating clearly and directly</span></label>
+    <label><input type="radio" name="q47" value="D"> <span class="opttext"><b>D.</b> Repeating commands until compliance is achieved</span></label>
+  </div>
+</div>
+<div class="question" id="q48">
+  <div class="qline"><span class="qnum">48.</span> <span class="qtext">According to section 3.1.8 (Honesty), how is integrity related to honesty?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q48" value="A"> <span class="opttext"><b>A.</b> Integrity is an optional add-on to honesty in security work</span></label>
+    <label><input type="radio" name="q48" value="B"> <span class="opttext"><b>B.</b> Integrity is the foundation of honesty</span></label>
+    <label><input type="radio" name="q48" value="C"> <span class="opttext"><b>C.</b> Integrity replaces honesty in professional settings</span></label>
+    <label><input type="radio" name="q48" value="D"> <span class="opttext"><b>D.</b> Integrity applies only to financial transactions</span></label>
+  </div>
+</div>
+<div class="chapter-header">PRINCIPLES OF COMMUNICATIONS</div>
+<div class="chapter-sub">Q49–Q57 (9 questions)</div>
+<div class="question" id="q49">
+  <div class="qline"><span class="qnum">49.</span> <span class="qtext">What is the purpose of core communication principles covered in section 4.0?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q49" value="A"> <span class="opttext"><b>A.</b> To establish reporting requirements for security agencies</span></label>
+    <label><input type="radio" name="q49" value="B"> <span class="opttext"><b>B.</b> To support sound security decisions and effective service</span></label>
+    <label><input type="radio" name="q49" value="C"> <span class="opttext"><b>C.</b> To define the legal boundaries of security communications</span></label>
+    <label><input type="radio" name="q49" value="D"> <span class="opttext"><b>D.</b> To replace written policies with verbal directives</span></label>
+  </div>
+</div>
+<div class="question" id="q50">
+  <div class="qline"><span class="qnum">50.</span> <span class="qtext">According to Thibodeau, how is communication defined?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q50" value="A"> <span class="opttext"><b>A.</b> The transfer of information between two parties using only verbal methods</span></label>
+    <label><input type="radio" name="q50" value="B"> <span class="opttext"><b>B.</b> The faithful reproduction of thought, idea, observation, instruction, request, greeting, or warning, expressed in verbal, written, electronic alarm annunciation, or pictorial media</span></label>
+    <label><input type="radio" name="q50" value="C"> <span class="opttext"><b>C.</b> The exchange of written documentation between security personnel</span></label>
+    <label><input type="radio" name="q50" value="D"> <span class="opttext"><b>D.</b> The formal reporting of incidents to supervisory personnel</span></label>
+  </div>
+</div>
+<div class="question" id="q51">
+  <div class="qline"><span class="qnum">51.</span> <span class="qtext">What role does nonverbal communication play for a private security guard?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q51" value="A"> <span class="opttext"><b>A.</b> It is irrelevant to professional security work</span></label>
+    <label><input type="radio" name="q51" value="B"> <span class="opttext"><b>B.</b> It is considered unprofessional and should be avoided</span></label>
+    <label><input type="radio" name="q51" value="C"> <span class="opttext"><b>C.</b> Nonverbal communication plays an important role in helping improve or worsen the communication skills of a private security guard</span></label>
+    <label><input type="radio" name="q51" value="D"> <span class="opttext"><b>D.</b> It only applies during formal interviews or interrogations</span></label>
+  </div>
+</div>
+<div class="question" id="q52">
+  <div class="qline"><span class="qnum">52.</span> <span class="qtext">According to the manual, how do personality factors affect communication?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q52" value="A"> <span class="opttext"><b>A.</b> Personality factors have no effect on professional communication</span></label>
+    <label><input type="radio" name="q52" value="B"> <span class="opttext"><b>B.</b> Personality factors can greatly influence the way people communicate with each other</span></label>
+    <label><input type="radio" name="q52" value="C"> <span class="opttext"><b>C.</b> Only extroversion affects communication in a security setting</span></label>
+    <label><input type="radio" name="q52" value="D"> <span class="opttext"><b>D.</b> Personality factors affect only written communication, not verbal</span></label>
+  </div>
+</div>
+<div class="question" id="q53">
+  <div class="qline"><span class="qnum">53.</span> <span class="qtext">How is the &quot;climate of an organization&quot; defined in the manual?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q53" value="A"> <span class="opttext"><b>A.</b> The physical temperature and working conditions of the facility</span></label>
+    <label><input type="radio" name="q53" value="B"> <span class="opttext"><b>B.</b> The organizational chart and reporting structure</span></label>
+    <label><input type="radio" name="q53" value="C"> <span class="opttext"><b>C.</b> The formal written policies established by management</span></label>
+    <label><input type="radio" name="q53" value="D"> <span class="opttext"><b>D.</b> The prevailing atmosphere or feel of the workplace, including the values, attitudes, behaviors, and expectations of employees</span></label>
+  </div>
+</div>
+<div class="question" id="q54">
+  <div class="qline"><span class="qnum">54.</span> <span class="qtext">How is active listening defined?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q54" value="A"> <span class="opttext"><b>A.</b> A technique where the listener asks questions without waiting for answers</span></label>
+    <label><input type="radio" name="q54" value="B"> <span class="opttext"><b>B.</b> A communication skill that involves fully concentrating on, understanding, and responding to the speaker</span></label>
+    <label><input type="radio" name="q54" value="C"> <span class="opttext"><b>C.</b> A process of documenting verbal communications for reporting purposes</span></label>
+    <label><input type="radio" name="q54" value="D"> <span class="opttext"><b>D.</b> A method of communicating using only body language and gestures</span></label>
+  </div>
+</div>
+<div class="question" id="q55">
+  <div class="qline"><span class="qnum">55.</span> <span class="qtext">What communication guideline does the manual recommend for security officers?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q55" value="A"> <span class="opttext"><b>A.</b> Use technical law enforcement terminology to establish authority</span></label>
+    <label><input type="radio" name="q55" value="B"> <span class="opttext"><b>B.</b> Avoid all verbal communication and rely solely on written reports</span></label>
+    <label><input type="radio" name="q55" value="C"> <span class="opttext"><b>C.</b> Speak and write in a clear and concise manner to avoid miscommunication, and remain confident in how you present yourself and how you speak</span></label>
+    <label><input type="radio" name="q55" value="D"> <span class="opttext"><b>D.</b> Use commanding language to ensure immediate compliance</span></label>
+  </div>
+</div>
+<div class="question" id="q56">
+  <div class="qline"><span class="qnum">56.</span> <span class="qtext">According to the manual, how must questioning be conducted if it is part of a guard&#x27;s job?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q56" value="A"> <span class="opttext"><b>A.</b> In a forceful tone to demonstrate authority</span></label>
+    <label><input type="radio" name="q56" value="B"> <span class="opttext"><b>B.</b> Only with the presence of law enforcement</span></label>
+    <label><input type="radio" name="q56" value="C"> <span class="opttext"><b>C.</b> In a neutral tone</span></label>
+    <label><input type="radio" name="q56" value="D"> <span class="opttext"><b>D.</b> Using predetermined scripted questions approved by management</span></label>
+  </div>
+</div>
+<div class="question" id="q57">
+  <div class="qline"><span class="qnum">57.</span> <span class="qtext">According to the manual, what is required when dealing with aggressive people?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q57" value="A"> <span class="opttext"><b>A.</b> Immediate physical intervention to prevent escalation</span></label>
+    <label><input type="radio" name="q57" value="B"> <span class="opttext"><b>B.</b> Tact and control</span></label>
+    <label><input type="radio" name="q57" value="C"> <span class="opttext"><b>C.</b> Mandatory reporting to law enforcement before engaging</span></label>
+    <label><input type="radio" name="q57" value="D"> <span class="opttext"><b>D.</b> Withdrawal from the situation until law enforcement arrives</span></label>
+  </div>
+</div>
+<div class="chapter-header">OBSERVATION AND INCIDENT REPORTING</div>
+<div class="chapter-sub">Q58–Q74 (17 questions)</div>
+<div class="question" id="q58">
+  <div class="qline"><span class="qnum">58.</span> <span class="qtext">How are security guard activities reported according to section 5.0?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q58" value="A"> <span class="opttext"><b>A.</b> Only through verbal briefings at the start and end of each shift</span></label>
+    <label><input type="radio" name="q58" value="B"> <span class="opttext"><b>B.</b> Through observation and incident reports to superiors and clients</span></label>
+    <label><input type="radio" name="q58" value="C"> <span class="opttext"><b>C.</b> Exclusively through digital surveillance systems</span></label>
+    <label><input type="radio" name="q58" value="D"> <span class="opttext"><b>D.</b> Only when requested by law enforcement</span></label>
+  </div>
+</div>
+<div class="question" id="q59">
+  <div class="qline"><span class="qnum">59.</span> <span class="qtext">How is &quot;observation&quot; defined in section 5.2?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q59" value="A"> <span class="opttext"><b>A.</b> The process of reviewing surveillance footage after an incident</span></label>
+    <label><input type="radio" name="q59" value="B"> <span class="opttext"><b>B.</b> The act of documenting witness statements during an investigation</span></label>
+    <label><input type="radio" name="q59" value="C"> <span class="opttext"><b>C.</b> The process of using our senses to gather information about the world around us</span></label>
+    <label><input type="radio" name="q59" value="D"> <span class="opttext"><b>D.</b> The formal review of incident reports by supervisors</span></label>
+  </div>
+</div>
+<div class="question" id="q60">
+  <div class="qline"><span class="qnum">60.</span> <span class="qtext">Which factor affecting observation involves the amount of focus a person applies to a situation?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q60" value="A"> <span class="opttext"><b>A.</b> Physical condition</span></label>
+    <label><input type="radio" name="q60" value="B"> <span class="opttext"><b>B.</b> Age</span></label>
+    <label><input type="radio" name="q60" value="C"> <span class="opttext"><b>C.</b> Attention</span></label>
+    <label><input type="radio" name="q60" value="D"> <span class="opttext"><b>D.</b> Prior experience</span></label>
+  </div>
+</div>
+<div class="question" id="q61">
+  <div class="qline"><span class="qnum">61.</span> <span class="qtext">How does the manual define &quot;the observation process&quot; in section 5.3?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q61" value="A"> <span class="opttext"><b>A.</b> The review of electronic monitoring systems for security threats</span></label>
+    <label><input type="radio" name="q61" value="B"> <span class="opttext"><b>B.</b> The formal documentation of security incidents in written reports</span></label>
+    <label><input type="radio" name="q61" value="C"> <span class="opttext"><b>C.</b> The systematic process of using our senses to gather information about the world around us</span></label>
+    <label><input type="radio" name="q61" value="D"> <span class="opttext"><b>D.</b> The analysis of forensic evidence at a crime scene</span></label>
+  </div>
+</div>
+<div class="question" id="q62">
+  <div class="qline"><span class="qnum">62.</span> <span class="qtext">When creating a physical description of a person, what should be included regarding age?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q62" value="A"> <span class="opttext"><b>A.</b> The exact birth date if available from identification</span></label>
+    <label><input type="radio" name="q62" value="B"> <span class="opttext"><b>B.</b> The person&#x27;s age, or an estimate if it is not clear</span></label>
+    <label><input type="radio" name="q62" value="C"> <span class="opttext"><b>C.</b> Only the general category such as youth, adult, or senior</span></label>
+    <label><input type="radio" name="q62" value="D"> <span class="opttext"><b>D.</b> Age should be omitted to avoid discrimination</span></label>
+  </div>
+</div>
+<div class="question" id="q63">
+  <div class="qline"><span class="qnum">63.</span> <span class="qtext">When documenting a vehicle description, what is the first element to identify?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q63" value="A"> <span class="opttext"><b>A.</b> The color of the vehicle</span></label>
+    <label><input type="radio" name="q63" value="B"> <span class="opttext"><b>B.</b> The license plate number</span></label>
+    <label><input type="radio" name="q63" value="C"> <span class="opttext"><b>C.</b> The make and model of the vehicle</span></label>
+    <label><input type="radio" name="q63" value="D"> <span class="opttext"><b>D.</b> The vehicle&#x27;s registration status</span></label>
+  </div>
+</div>
+<div class="question" id="q64">
+  <div class="qline"><span class="qnum">64.</span> <span class="qtext">How is report writing defined in section 5.6?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q64" value="A"> <span class="opttext"><b>A.</b> An informal process of recording daily activities</span></label>
+    <label><input type="radio" name="q64" value="B"> <span class="opttext"><b>B.</b> A legal document that must be reviewed by an attorney before filing</span></label>
+    <label><input type="radio" name="q64" value="C"> <span class="opttext"><b>C.</b> A structured form of writing that communicates information in a clear and concise manner</span></label>
+    <label><input type="radio" name="q64" value="D"> <span class="opttext"><b>D.</b> A form of communication exclusively for supervisory staff</span></label>
+  </div>
+</div>
+<div class="question" id="q65">
+  <div class="qline"><span class="qnum">65.</span> <span class="qtext">What six questions must be addressed when writing a security report?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q65" value="A"> <span class="opttext"><b>A.</b> Who, where, when, what, how many, and outcome</span></label>
+    <label><input type="radio" name="q65" value="B"> <span class="opttext"><b>B.</b> What happened, where, who was involved, and the result</span></label>
+    <label><input type="radio" name="q65" value="C"> <span class="opttext"><b>C.</b> What, when, who, how many, who reported, and outcome</span></label>
+    <label><input type="radio" name="q65" value="D"> <span class="opttext"><b>D.</b> Who, what, when, where, why, and how</span></label>
+  </div>
+</div>
+<div class="question" id="q66">
+  <div class="qline"><span class="qnum">66.</span> <span class="qtext">What are vehicle logs?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q66" value="A"> <span class="opttext"><b>A.</b> Electronic systems used to track GPS location of patrol vehicles</span></label>
+    <label><input type="radio" name="q66" value="B"> <span class="opttext"><b>B.</b> Written records that document the use and maintenance of a vehicle over a period of time</span></label>
+    <label><input type="radio" name="q66" value="C"> <span class="opttext"><b>C.</b> Digital reports submitted to law enforcement after vehicle incidents</span></label>
+    <label><input type="radio" name="q66" value="D"> <span class="opttext"><b>D.</b> Maintenance schedules prepared by security agency mechanics</span></label>
+  </div>
+</div>
+<div class="question" id="q67">
+  <div class="qline"><span class="qnum">67.</span> <span class="qtext">What do material control passes/logs track?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q67" value="A"> <span class="opttext"><b>A.</b> Personnel entering and exiting a secured facility</span></label>
+    <label><input type="radio" name="q67" value="B"> <span class="opttext"><b>B.</b> Electronic access credentials for authorized personnel</span></label>
+    <label><input type="radio" name="q67" value="C"> <span class="opttext"><b>C.</b> Materials coming in and going out of a secured premise</span></label>
+    <label><input type="radio" name="q67" value="D"> <span class="opttext"><b>D.</b> Visitor identification records at a security checkpoint</span></label>
+  </div>
+</div>
+<div class="question" id="q68">
+  <div class="qline"><span class="qnum">68.</span> <span class="qtext">How are incident reports defined in section 5.7.6?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q68" value="A"> <span class="opttext"><b>A.</b> Formal legal documents submitted to law enforcement after every shift</span></label>
+    <label><input type="radio" name="q68" value="B"> <span class="opttext"><b>B.</b> Written records that document an unexpected or undesirable event that occurs in the workplace</span></label>
+    <label><input type="radio" name="q68" value="C"> <span class="opttext"><b>C.</b> Digital photographs of crime scenes taken during security patrols</span></label>
+    <label><input type="radio" name="q68" value="D"> <span class="opttext"><b>D.</b> Verbal summaries given to supervisors at the end of each shift</span></label>
+  </div>
+</div>
+<div class="question" id="q69">
+  <div class="qline"><span class="qnum">69.</span> <span class="qtext">What is one benefit of electronic record systems for security documentation?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q69" value="A"> <span class="opttext"><b>A.</b> They eliminate the need for incident reports</span></label>
+    <label><input type="radio" name="q69" value="B"> <span class="opttext"><b>B.</b> They automatically alert law enforcement when incidents occur</span></label>
+    <label><input type="radio" name="q69" value="C"> <span class="opttext"><b>C.</b> They replace the need for written post orders</span></label>
+    <label><input type="radio" name="q69" value="D"> <span class="opttext"><b>D.</b> Records can be accessed quickly and easily, saving time and increasing productivity</span></label>
+  </div>
+</div>
+<div class="question" id="q70">
+  <div class="qline"><span class="qnum">70.</span> <span class="qtext">How does automation benefit security record-keeping accuracy?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q70" value="A"> <span class="opttext"><b>A.</b> Automation prevents security officers from modifying records</span></label>
+    <label><input type="radio" name="q70" value="B"> <span class="opttext"><b>B.</b> Automation can reduce errors and inconsistencies by supporting data entry and analysis</span></label>
+    <label><input type="radio" name="q70" value="C"> <span class="opttext"><b>C.</b> Automation eliminates the need for supervisor review of reports</span></label>
+    <label><input type="radio" name="q70" value="D"> <span class="opttext"><b>D.</b> Automation requires less training to implement than manual systems</span></label>
+  </div>
+</div>
+<div class="question" id="q71">
+  <div class="qline"><span class="qnum">71.</span> <span class="qtext">When must incident and observation reports be completed?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q71" value="A"> <span class="opttext"><b>A.</b> Within 72 hours of an incident</span></label>
+    <label><input type="radio" name="q71" value="B"> <span class="opttext"><b>B.</b> Only when requested by supervisors or law enforcement</span></label>
+    <label><input type="radio" name="q71" value="C"> <span class="opttext"><b>C.</b> By the end of each day</span></label>
+    <label><input type="radio" name="q71" value="D"> <span class="opttext"><b>D.</b> Before the security officer leaves the premises each shift</span></label>
+  </div>
+</div>
+<div class="question" id="q72">
+  <div class="qline"><span class="qnum">72.</span> <span class="qtext">What do investigative reports contain?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q72" value="A"> <span class="opttext"><b>A.</b> Only the incident date, time, and location</span></label>
+    <label><input type="radio" name="q72" value="B"> <span class="opttext"><b>B.</b> Only the names of suspects involved in an incident</span></label>
+    <label><input type="radio" name="q72" value="C"> <span class="opttext"><b>C.</b> A detailed account of findings that may include witness interviews, evidence, and analysis</span></label>
+    <label><input type="radio" name="q72" value="D"> <span class="opttext"><b>D.</b> A summary of actions taken by law enforcement</span></label>
+  </div>
+</div>
+<div class="question" id="q73">
+  <div class="qline"><span class="qnum">73.</span> <span class="qtext">What is the purpose of a recommendation report?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q73" value="A"> <span class="opttext"><b>A.</b> To summarize criminal activity for law enforcement</span></label>
+    <label><input type="radio" name="q73" value="B"> <span class="opttext"><b>B.</b> To document chain of custody for evidence</span></label>
+    <label><input type="radio" name="q73" value="C"> <span class="opttext"><b>C.</b> To provide recommendations or proposals for a specific course of action</span></label>
+    <label><input type="radio" name="q73" value="D"> <span class="opttext"><b>D.</b> To record the personal identification of all visitors</span></label>
+  </div>
+</div>
+<div class="question" id="q74">
+  <div class="qline"><span class="qnum">74.</span> <span class="qtext">When creating a physical description of a person, what does &quot;physical condition&quot; refer to?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q74" value="A"> <span class="opttext"><b>A.</b> The legal status of the person based on criminal records</span></label>
+    <label><input type="radio" name="q74" value="B"> <span class="opttext"><b>B.</b> The person&#x27;s clothing and accessories at the time of the incident</span></label>
+    <label><input type="radio" name="q74" value="C"> <span class="opttext"><b>C.</b> Physical characteristics that may indicate health or level of physical activity</span></label>
+    <label><input type="radio" name="q74" value="D"> <span class="opttext"><b>D.</b> The person&#x27;s emotional state during the incident</span></label>
+  </div>
+</div>
+<div class="chapter-header">PRINCIPLES OF ACCESS CONTROL</div>
+<div class="chapter-sub">Q75–Q78 (4 questions)</div>
+<div class="question" id="q75">
+  <div class="qline"><span class="qnum">75.</span> <span class="qtext">How is access control defined in section 6.0?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q75" value="A"> <span class="opttext"><b>A.</b> A list of personnel authorized to enter a secured facility</span></label>
+    <label><input type="radio" name="q75" value="B"> <span class="opttext"><b>B.</b> An electronic device that logs all entries and exits at a facility</span></label>
+    <label><input type="radio" name="q75" value="C"> <span class="opttext"><b>C.</b> A set of procedures (and sometimes technology) used to decide whether a request for access—physical or digital—should be granted</span></label>
+    <label><input type="radio" name="q75" value="D"> <span class="opttext"><b>D.</b> A system of physical barriers designed to prevent unauthorized entry</span></label>
+  </div>
+</div>
+<div class="question" id="q76">
+  <div class="qline"><span class="qnum">76.</span> <span class="qtext">What does an access control system use to determine whether a door or gate should be opened?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q76" value="A"> <span class="opttext"><b>A.</b> A visual identification process conducted by a security officer</span></label>
+    <label><input type="radio" name="q76" value="B"> <span class="opttext"><b>B.</b> At least one stream of data, such as an RFID chip, biometric data, or a code</span></label>
+    <label><input type="radio" name="q76" value="C"> <span class="opttext"><b>C.</b> A written authorization form from the property owner</span></label>
+    <label><input type="radio" name="q76" value="D"> <span class="opttext"><b>D.</b> A verbal confirmation from an authorized supervisor</span></label>
+  </div>
+</div>
+<div class="question" id="q77">
+  <div class="qline"><span class="qnum">77.</span> <span class="qtext">What is the goal when creating and tailoring access control procedures?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q77" value="A"> <span class="opttext"><b>A.</b> To reduce the cost of security personnel required at each location</span></label>
+    <label><input type="radio" name="q77" value="B"> <span class="opttext"><b>B.</b> To ensure maximum visibility of security personnel to all visitors</span></label>
+    <label><input type="radio" name="q77" value="C"> <span class="opttext"><b>C.</b> To replace human security officers with automated systems</span></label>
+    <label><input type="radio" name="q77" value="D"> <span class="opttext"><b>D.</b> To present a clear perception of safety and security, discouraging policy violations or criminal activity</span></label>
+  </div>
+</div>
+<div class="question" id="q78">
+  <div class="qline"><span class="qnum">78.</span> <span class="qtext">Which of the following components is part of a typical electronic security system for a commercial building?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q78" value="A"> <span class="opttext"><b>A.</b> Armed security personnel at every access point</span></label>
+    <label><input type="radio" name="q78" value="B"> <span class="opttext"><b>B.</b> Biometric identification only with no physical barriers</span></label>
+    <label><input type="radio" name="q78" value="C"> <span class="opttext"><b>C.</b> On-site law enforcement presence at all times</span></label>
+    <label><input type="radio" name="q78" value="D"> <span class="opttext"><b>D.</b> Multi-layered commercial access control, perimeter security, CCTV, and sensors and detectors</span></label>
+  </div>
+</div>
+<div class="chapter-header">PATROLS</div>
+<div class="chapter-sub">Q79–Q82 (4 questions)</div>
+<div class="question" id="q79">
+  <div class="qline"><span class="qnum">79.</span> <span class="qtext">According to section 7.0, what is patrol described as?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q79" value="A"> <span class="opttext"><b>A.</b> The final line of defense in any security operation</span></label>
+    <label><input type="radio" name="q79" value="B"> <span class="opttext"><b>B.</b> A supplementary activity performed only when incidents are expected</span></label>
+    <label><input type="radio" name="q79" value="C"> <span class="opttext"><b>C.</b> A deterrence strategy used only by law enforcement agencies</span></label>
+    <label><input type="radio" name="q79" value="D"> <span class="opttext"><b>D.</b> The backbone of any security or policing operation</span></label>
+  </div>
+</div>
+<div class="question" id="q80">
+  <div class="qline"><span class="qnum">80.</span> <span class="qtext">What is the stated goal of patrol according to the manual?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q80" value="A"> <span class="opttext"><b>A.</b> To document all activities during a shift and report to supervisors</span></label>
+    <label><input type="radio" name="q80" value="B"> <span class="opttext"><b>B.</b> To replace stationary security posts at all facilities</span></label>
+    <label><input type="radio" name="q80" value="C"> <span class="opttext"><b>C.</b> Deterrence, surveillance, and responding to potential threats that might otherwise remain hidden</span></label>
+    <label><input type="radio" name="q80" value="D"> <span class="opttext"><b>D.</b> To provide physical security for personnel only</span></label>
+  </div>
+</div>
+<div class="question" id="q81">
+  <div class="qline"><span class="qnum">81.</span> <span class="qtext">How is a vehicle patrol defined in section 7.3?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q81" value="A"> <span class="opttext"><b>A.</b> A patrol conducted by multiple security officers in a group</span></label>
+    <label><input type="radio" name="q81" value="B"> <span class="opttext"><b>B.</b> A patrol that uses surveillance cameras mounted on vehicles</span></label>
+    <label><input type="radio" name="q81" value="C"> <span class="opttext"><b>C.</b> A patrol method reserved only for law enforcement agencies</span></label>
+    <label><input type="radio" name="q81" value="D"> <span class="opttext"><b>D.</b> Using a motor vehicle to patrol a designated area, where the vehicle may be marked or unmarked depending on the purpose of the patrol</span></label>
+  </div>
+</div>
+<div class="question" id="q82">
+  <div class="qline"><span class="qnum">82.</span> <span class="qtext">Why is it important to maintain random patrolling intervals according to section 7.5?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q82" value="A"> <span class="opttext"><b>A.</b> Random intervals ensure all areas receive equal security coverage</span></label>
+    <label><input type="radio" name="q82" value="B"> <span class="opttext"><b>B.</b> Random intervals reduce overtime costs for security agencies</span></label>
+    <label><input type="radio" name="q82" value="C"> <span class="opttext"><b>C.</b> So there is not enough repetitiveness for an onlooker to identify a pattern</span></label>
+    <label><input type="radio" name="q82" value="D"> <span class="opttext"><b>D.</b> Random intervals are required by Florida statute for all security patrols</span></label>
+  </div>
+</div>
+<div class="chapter-header">PRINCIPLES OF SAFEGUARDING INFORMATION</div>
+<div class="chapter-sub">Q83–Q86 (4 questions)</div>
+<div class="question" id="q83">
+  <div class="qline"><span class="qnum">83.</span> <span class="qtext">What is safeguarding information an important part of ensuring?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q83" value="A"> <span class="opttext"><b>A.</b> Maintaining physical security of a facility</span></label>
+    <label><input type="radio" name="q83" value="B"> <span class="opttext"><b>B.</b> Complying with FDACS licensing requirements</span></label>
+    <label><input type="radio" name="q83" value="C"> <span class="opttext"><b>C.</b> The confidentiality, integrity, and availability of data</span></label>
+    <label><input type="radio" name="q83" value="D"> <span class="opttext"><b>D.</b> Reducing the cost of security training programs</span></label>
+  </div>
+</div>
+<div class="question" id="q84">
+  <div class="qline"><span class="qnum">84.</span> <span class="qtext">What does the principle of confidentiality in safeguarding information require?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q84" value="A"> <span class="opttext"><b>A.</b> That all security information be shared with law enforcement upon request</span></label>
+    <label><input type="radio" name="q84" value="B"> <span class="opttext"><b>B.</b> That sensitive information be protected from unauthorized disclosure</span></label>
+    <label><input type="radio" name="q84" value="C"> <span class="opttext"><b>C.</b> That all data be backed up in multiple locations</span></label>
+    <label><input type="radio" name="q84" value="D"> <span class="opttext"><b>D.</b> That security personnel maintain a daily log of all information accessed</span></label>
+  </div>
+</div>
+<div class="question" id="q85">
+  <div class="qline"><span class="qnum">85.</span> <span class="qtext">How must customer information such as names, addresses, and payment information be treated?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q85" value="A"> <span class="opttext"><b>A.</b> It must be shared with management at the end of each shift</span></label>
+    <label><input type="radio" name="q85" value="B"> <span class="opttext"><b>B.</b> It must be stored in a central database accessible to all employees</span></label>
+    <label><input type="radio" name="q85" value="C"> <span class="opttext"><b>C.</b> It is protected by privacy laws and must not be disclosed without the customer&#x27;s consent</span></label>
+    <label><input type="radio" name="q85" value="D"> <span class="opttext"><b>D.</b> It must be reported to FDACS as part of licensing requirements</span></label>
+  </div>
+</div>
+<div class="question" id="q86">
+  <div class="qline"><span class="qnum">86.</span> <span class="qtext">What does proper password management require?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q86" value="A"> <span class="opttext"><b>A.</b> Using the same password for multiple accounts for ease of access</span></label>
+    <label><input type="radio" name="q86" value="B"> <span class="opttext"><b>B.</b> Sharing passwords with trusted colleagues for backup purposes</span></label>
+    <label><input type="radio" name="q86" value="C"> <span class="opttext"><b>C.</b> Documenting all passwords in a secure written log accessible to supervisors</span></label>
+    <label><input type="radio" name="q86" value="D"> <span class="opttext"><b>D.</b> Using strong, unique passwords, changing them regularly, keeping them confidential, and not sharing them</span></label>
+  </div>
+</div>
+<div class="chapter-header">PHYSICAL SECURITY</div>
+<div class="chapter-sub">Q87–Q90 (4 questions)</div>
+<div class="question" id="q87">
+  <div class="qline"><span class="qnum">87.</span> <span class="qtext">How is CPTED defined in section 9.1?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q87" value="A"> <span class="opttext"><b>A.</b> A physical barrier system using fences and walls to prevent unauthorized access</span></label>
+    <label><input type="radio" name="q87" value="B"> <span class="opttext"><b>B.</b> A crime prevention theory that uses tactical design based on what the current environment has to offer</span></label>
+    <label><input type="radio" name="q87" value="C"> <span class="opttext"><b>C.</b> A law enforcement strategy for reducing crime in urban areas</span></label>
+    <label><input type="radio" name="q87" value="D"> <span class="opttext"><b>D.</b> A certification program for security professionals in environmental design</span></label>
+  </div>
+</div>
+<div class="question" id="q88">
+  <div class="qline"><span class="qnum">88.</span> <span class="qtext">How are locks defined in section 9.3?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q88" value="A"> <span class="opttext"><b>A.</b> Electronic devices that restrict access using biometric data</span></label>
+    <label><input type="radio" name="q88" value="B"> <span class="opttext"><b>B.</b> Physical barriers required at all entry points under Florida law</span></label>
+    <label><input type="radio" name="q88" value="C"> <span class="opttext"><b>C.</b> Fastening devices that hold onto a physical object and deny entry unless a key is presented</span></label>
+    <label><input type="radio" name="q88" value="D"> <span class="opttext"><b>D.</b> Security tools exclusively used in commercial facilities</span></label>
+  </div>
+</div>
+<div class="question" id="q89">
+  <div class="qline"><span class="qnum">89.</span> <span class="qtext">What are intrusion alarm systems designed to do according to section 9.7?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q89" value="A"> <span class="opttext"><b>A.</b> Alert security personnel of all visitor activity at a facility</span></label>
+    <label><input type="radio" name="q89" value="B"> <span class="opttext"><b>B.</b> Detect unauthorized access to a building or vicinity</span></label>
+    <label><input type="radio" name="q89" value="C"> <span class="opttext"><b>C.</b> Monitor employee behavior and workplace activity</span></label>
+    <label><input type="radio" name="q89" value="D"> <span class="opttext"><b>D.</b> Record all access events for security reporting purposes</span></label>
+  </div>
+</div>
+<div class="question" id="q90">
+  <div class="qline"><span class="qnum">90.</span> <span class="qtext">What is the purpose of a silent alarm?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q90" value="A"> <span class="opttext"><b>A.</b> To alert building occupants to evacuate in an emergency</span></label>
+    <label><input type="radio" name="q90" value="B"> <span class="opttext"><b>B.</b> To minimize false alarm incidents at secured facilities</span></label>
+    <label><input type="radio" name="q90" value="C"> <span class="opttext"><b>C.</b> To automatically notify law enforcement of all access attempts</span></label>
+    <label><input type="radio" name="q90" value="D"> <span class="opttext"><b>D.</b> To help apprehend a suspect without the suspect knowing authorities or security personnel are on the way</span></label>
+  </div>
+</div>
+<div class="chapter-header">INTERVIEWING TECHNIQUES</div>
+<div class="chapter-sub">Q91–Q94 (4 questions)</div>
+<div class="question" id="q91">
+  <div class="qline"><span class="qnum">91.</span> <span class="qtext">When should security guards use interviewing techniques?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q91" value="A"> <span class="opttext"><b>A.</b> Whenever a guard suspects criminal activity regardless of available evidence</span></label>
+    <label><input type="radio" name="q91" value="B"> <span class="opttext"><b>B.</b> Only at the direction of a law enforcement officer</span></label>
+    <label><input type="radio" name="q91" value="C"> <span class="opttext"><b>C.</b> Only when the guard has the facts</span></label>
+    <label><input type="radio" name="q91" value="D"> <span class="opttext"><b>D.</b> Only when the interviewee provides written consent</span></label>
+  </div>
+</div>
+<div class="question" id="q92">
+  <div class="qline"><span class="qnum">92.</span> <span class="qtext">What is the goal of a stress-based interview technique?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q92" value="A"> <span class="opttext"><b>A.</b> To build rapport with the interviewee to encourage truthful responses</span></label>
+    <label><input type="radio" name="q92" value="B"> <span class="opttext"><b>B.</b> To increase the fight-or-flight response in the interviewee</span></label>
+    <label><input type="radio" name="q92" value="C"> <span class="opttext"><b>C.</b> To remain neutral and avoid emotional responses from the subject</span></label>
+    <label><input type="radio" name="q92" value="D"> <span class="opttext"><b>D.</b> To collect factual information using open-ended questions only</span></label>
+  </div>
+</div>
+<div class="question" id="q93">
+  <div class="qline"><span class="qnum">93.</span> <span class="qtext">What is an open-ended interview approach?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q93" value="A"> <span class="opttext"><b>A.</b> An approach that uses a strict script of predetermined questions</span></label>
+    <label><input type="radio" name="q93" value="B"> <span class="opttext"><b>B.</b> An approach where you do not have a specific direction and address issues as they arise</span></label>
+    <label><input type="radio" name="q93" value="C"> <span class="opttext"><b>C.</b> An approach exclusively used in criminal investigations</span></label>
+    <label><input type="radio" name="q93" value="D"> <span class="opttext"><b>D.</b> An approach that requires recording equipment to be effective</span></label>
+  </div>
+</div>
+<div class="question" id="q94">
+  <div class="qline"><span class="qnum">94.</span> <span class="qtext">According to the manual, what is the best way to end an interview?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q94" value="A"> <span class="opttext"><b>A.</b> With a clear statement of whether the subject is a suspect</span></label>
+    <label><input type="radio" name="q94" value="B"> <span class="opttext"><b>B.</b> By summarizing all information gathered during the interview</span></label>
+    <label><input type="radio" name="q94" value="C"> <span class="opttext"><b>C.</b> Without burning bridges</span></label>
+    <label><input type="radio" name="q94" value="D"> <span class="opttext"><b>D.</b> By informing the interviewee of the consequences of dishonesty</span></label>
+  </div>
+</div>
+<div class="chapter-header">EMERGENCY PREPAREDNESS</div>
+<div class="chapter-sub">Q95–Q100 (6 questions)</div>
+<div class="question" id="q95">
+  <div class="qline"><span class="qnum">95.</span> <span class="qtext">What does the manual advise regarding companies attempting to resolve emergency matters independently?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q95" value="A"> <span class="opttext"><b>A.</b> Companies should always resolve security matters before involving law enforcement</span></label>
+    <label><input type="radio" name="q95" value="B"> <span class="opttext"><b>B.</b> It is strongly advised that companies do not attempt to resolve matters on their own to avoid potential charges or lawsuits</span></label>
+    <label><input type="radio" name="q95" value="C"> <span class="opttext"><b>C.</b> Companies may resolve security matters independently if they have sufficient resources</span></label>
+    <label><input type="radio" name="q95" value="D"> <span class="opttext"><b>D.</b> Companies must obtain written authorization before contacting emergency services</span></label>
+  </div>
+</div>
+<div class="question" id="q96">
+  <div class="qline"><span class="qnum">96.</span> <span class="qtext">How is a workplace emergency defined in section 11.3?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q96" value="A"> <span class="opttext"><b>A.</b> Any situation where law enforcement must be notified immediately</span></label>
+    <label><input type="radio" name="q96" value="B"> <span class="opttext"><b>B.</b> A planned drill that tests an organization&#x27;s emergency response procedures</span></label>
+    <label><input type="radio" name="q96" value="C"> <span class="opttext"><b>C.</b> Any security incident that results in property damage</span></label>
+    <label><input type="radio" name="q96" value="D"> <span class="opttext"><b>D.</b> An unforeseen situation that can threaten employees and customers and disrupt an organization</span></label>
+  </div>
+</div>
+<div class="question" id="q97">
+  <div class="qline"><span class="qnum">97.</span> <span class="qtext">What responsibility do business owners have regarding workplace safety according to section 11.3?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q97" value="A"> <span class="opttext"><b>A.</b> Business owners are only responsible for protecting physical property</span></label>
+    <label><input type="radio" name="q97" value="B"> <span class="opttext"><b>B.</b> Business owners must hire security personnel to be responsible for all safety matters</span></label>
+    <label><input type="radio" name="q97" value="C"> <span class="opttext"><b>C.</b> Business owners are responsible only for complying with OSHA requirements</span></label>
+    <label><input type="radio" name="q97" value="D"> <span class="opttext"><b>D.</b> Business owners have a responsibility to ensure the safety and security of employees and customers on-premises</span></label>
+  </div>
+</div>
+<div class="question" id="q98">
+  <div class="qline"><span class="qnum">98.</span> <span class="qtext">What should security officers do regarding communication during an emergency?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q98" value="A"> <span class="opttext"><b>A.</b> Communicate only with law enforcement and avoid contacting building occupants</span></label>
+    <label><input type="radio" name="q98" value="B"> <span class="opttext"><b>B.</b> Wait for instructions from management before communicating with anyone</span></label>
+    <label><input type="radio" name="q98" value="C"> <span class="opttext"><b>C.</b> Limit communications to prevent panic among employees and visitors</span></label>
+    <label><input type="radio" name="q98" value="D"> <span class="opttext"><b>D.</b> Listen to safety officials and send timely updates to everyone concerned</span></label>
+  </div>
+</div>
+<div class="question" id="q99">
+  <div class="qline"><span class="qnum">99.</span> <span class="qtext">How should bomb threats always be treated according to the manual?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q99" value="A"> <span class="opttext"><b>A.</b> As routine incidents unless a device is actually found</span></label>
+    <label><input type="radio" name="q99" value="B"> <span class="opttext"><b>B.</b> As non-credible until verified by law enforcement</span></label>
+    <label><input type="radio" name="q99" value="C"> <span class="opttext"><b>C.</b> As training exercises unless a specific target is identified</span></label>
+    <label><input type="radio" name="q99" value="D"> <span class="opttext"><b>D.</b> As serious threats that should never be taken lightly</span></label>
+  </div>
+</div>
+<div class="question" id="q100">
+  <div class="qline"><span class="qnum">100.</span> <span class="qtext">Why is quick reaction by security officers important during bomb threat situations?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q100" value="A"> <span class="opttext"><b>A.</b> It demonstrates compliance with FDACS emergency response requirements</span></label>
+    <label><input type="radio" name="q100" value="B"> <span class="opttext"><b>B.</b> It prevents the organization from being liable for property damage</span></label>
+    <label><input type="radio" name="q100" value="C"> <span class="opttext"><b>C.</b> Quick reaction by security officers may save lives and property</span></label>
+    <label><input type="radio" name="q100" value="D"> <span class="opttext"><b>D.</b> It allows security officers to receive commendations from law enforcement</span></label>
+  </div>
+</div>
+<div class="chapter-header">SAFETY AWARENESS</div>
+<div class="chapter-sub">Q101–Q111 (11 questions)</div>
+<div class="question" id="q101">
+  <div class="qline"><span class="qnum">101.</span> <span class="qtext">How is safety awareness described in section 12.0?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q101" value="A"> <span class="opttext"><b>A.</b> An optional training component for advanced security officers</span></label>
+    <label><input type="radio" name="q101" value="B"> <span class="opttext"><b>B.</b> A requirement only for armed security officers under Florida law</span></label>
+    <label><input type="radio" name="q101" value="C"> <span class="opttext"><b>C.</b> A supplementary duty performed only when requested by management</span></label>
+    <label><input type="radio" name="q101" value="D"> <span class="opttext"><b>D.</b> A major responsibility, commitment, and obligation of security officers in any setting</span></label>
+  </div>
+</div>
+<div class="question" id="q102">
+  <div class="qline"><span class="qnum">102.</span> <span class="qtext">What common misconception do security officers sometimes have about safety responsibilities?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q102" value="A"> <span class="opttext"><b>A.</b> That safety applies only to physical security threats</span></label>
+    <label><input type="radio" name="q102" value="B"> <span class="opttext"><b>B.</b> That only the building owner is responsible for safety</span></label>
+    <label><input type="radio" name="q102" value="C"> <span class="opttext"><b>C.</b> That security officers only need to focus on threats from the outside and that employees or occupants only become their concern when specifically asked to get involved</span></label>
+    <label><input type="radio" name="q102" value="D"> <span class="opttext"><b>D.</b> That safety awareness requires advanced medical training</span></label>
+  </div>
+</div>
+<div class="question" id="q103">
+  <div class="qline"><span class="qnum">103.</span> <span class="qtext">According to the NFPA, how many different kinds of fires are there?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q103" value="A"> <span class="opttext"><b>A.</b> Four</span></label>
+    <label><input type="radio" name="q103" value="B"> <span class="opttext"><b>B.</b> Five</span></label>
+    <label><input type="radio" name="q103" value="C"> <span class="opttext"><b>C.</b> Six</span></label>
+    <label><input type="radio" name="q103" value="D"> <span class="opttext"><b>D.</b> Eight</span></label>
+  </div>
+</div>
+<div class="question" id="q104">
+  <div class="qline"><span class="qnum">104.</span> <span class="qtext">How is the class of a fire determined according to the NFPA?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q104" value="A"> <span class="opttext"><b>A.</b> By the size and spread of the fire</span></label>
+    <label><input type="radio" name="q104" value="B"> <span class="opttext"><b>B.</b> By the response time of the fire department</span></label>
+    <label><input type="radio" name="q104" value="C"> <span class="opttext"><b>C.</b> Based primarily on the fuel type and source</span></label>
+    <label><input type="radio" name="q104" value="D"> <span class="opttext"><b>D.</b> By the building construction and materials used</span></label>
+  </div>
+</div>
+<div class="question" id="q105">
+  <div class="qline"><span class="qnum">105.</span> <span class="qtext">Which class of fire involves solids such as paper, cardboard, wood, and manufacturing materials?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q105" value="A"> <span class="opttext"><b>A.</b> Class B</span></label>
+    <label><input type="radio" name="q105" value="B"> <span class="opttext"><b>B.</b> Class A</span></label>
+    <label><input type="radio" name="q105" value="C"> <span class="opttext"><b>C.</b> Class C</span></label>
+    <label><input type="radio" name="q105" value="D"> <span class="opttext"><b>D.</b> Class D</span></label>
+  </div>
+</div>
+<div class="question" id="q106">
+  <div class="qline"><span class="qnum">106.</span> <span class="qtext">What types of fires are CO2 extinguishers suited for?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q106" value="A"> <span class="opttext"><b>A.</b> Class A and Class F fires only</span></label>
+    <label><input type="radio" name="q106" value="B"> <span class="opttext"><b>B.</b> Class C and Class D fires only</span></label>
+    <label><input type="radio" name="q106" value="C"> <span class="opttext"><b>C.</b> Liquid-based fires (Class B) and electrical fires</span></label>
+    <label><input type="radio" name="q106" value="D"> <span class="opttext"><b>D.</b> All fire classes equally</span></label>
+  </div>
+</div>
+<div class="question" id="q107">
+  <div class="qline"><span class="qnum">107.</span> <span class="qtext">What type of fire are wet chemical extinguishers best suited for, and where should security officers be specifically trained for this?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q107" value="A"> <span class="opttext"><b>A.</b> Class A fires; officers at warehouses should be trained</span></label>
+    <label><input type="radio" name="q107" value="B"> <span class="opttext"><b>B.</b> Class B fires; officers at industrial facilities should be trained</span></label>
+    <label><input type="radio" name="q107" value="C"> <span class="opttext"><b>C.</b> Class F fires; security officers in restaurants should be trained</span></label>
+    <label><input type="radio" name="q107" value="D"> <span class="opttext"><b>D.</b> Class E fires; officers at hospitals should be trained</span></label>
+  </div>
+</div>
+<div class="question" id="q108">
+  <div class="qline"><span class="qnum">108.</span> <span class="qtext">What is OSHA and where does it originate?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q108" value="A"> <span class="opttext"><b>A.</b> A private safety certification organization based in Florida</span></label>
+    <label><input type="radio" name="q108" value="B"> <span class="opttext"><b>B.</b> A division of the Florida Department of Agriculture and Consumer Services</span></label>
+    <label><input type="radio" name="q108" value="C"> <span class="opttext"><b>C.</b> A regulatory agency originating from the United States Department of Labor</span></label>
+    <label><input type="radio" name="q108" value="D"> <span class="opttext"><b>D.</b> A non-profit organization that establishes industry safety standards</span></label>
+  </div>
+</div>
+<div class="question" id="q109">
+  <div class="qline"><span class="qnum">109.</span> <span class="qtext">What federal powers does OSHA have regarding the workplace?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q109" value="A"> <span class="opttext"><b>A.</b> The authority to issue criminal charges for safety violations</span></label>
+    <label><input type="radio" name="q109" value="B"> <span class="opttext"><b>B.</b> The power to conduct warrantless searches of any private residence</span></label>
+    <label><input type="radio" name="q109" value="C"> <span class="opttext"><b>C.</b> Federal visitorial powers that allow it to inspect and examine workplaces to ensure they follow necessary protocols and that working conditions are safe</span></label>
+    <label><input type="radio" name="q109" value="D"> <span class="opttext"><b>D.</b> The ability to revoke business licenses for non-compliance</span></label>
+  </div>
+</div>
+<div class="question" id="q110">
+  <div class="qline"><span class="qnum">110.</span> <span class="qtext">What did OSHA create that security officers should be aware of?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q110" value="A"> <span class="opttext"><b>A.</b> Licensing requirements for all security professionals</span></label>
+    <label><input type="radio" name="q110" value="B"> <span class="opttext"><b>B.</b> A certification program for workplace safety officers</span></label>
+    <label><input type="radio" name="q110" value="C"> <span class="opttext"><b>C.</b> Training requirements for Class D licensees in Florida</span></label>
+    <label><input type="radio" name="q110" value="D"> <span class="opttext"><b>D.</b> Several standards security officers should be aware of</span></label>
+  </div>
+</div>
+<div class="question" id="q111">
+  <div class="qline"><span class="qnum">111.</span> <span class="qtext">Why are CO2 extinguishers not suitable for oil-based fires?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q111" value="A"> <span class="opttext"><b>A.</b> Because CO2 gas reacts chemically with oil to cause explosions</span></label>
+    <label><input type="radio" name="q111" value="B"> <span class="opttext"><b>B.</b> Because the CO2 gas becomes very cold when used</span></label>
+    <label><input type="radio" name="q111" value="C"> <span class="opttext"><b>C.</b> Because CO2 cannot smother oil-based flames effectively</span></label>
+    <label><input type="radio" name="q111" value="D"> <span class="opttext"><b>D.</b> Because oil-based fires require higher pressure than CO2 provides</span></label>
+  </div>
+</div>
+<div class="chapter-header">MEDICAL EMERGENCIES</div>
+<div class="chapter-sub">Q112–Q130 (19 questions)</div>
+<div class="question" id="q112">
+  <div class="qline"><span class="qnum">112.</span> <span class="qtext">What is notable about the Florida Good Samaritan Act according to the manual?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q112" value="A"> <span class="opttext"><b>A.</b> It applies only to licensed medical professionals in Florida</span></label>
+    <label><input type="radio" name="q112" value="B"> <span class="opttext"><b>B.</b> It requires all private citizens to assist in medical emergencies</span></label>
+    <label><input type="radio" name="q112" value="C"> <span class="opttext"><b>C.</b> It was enacted specifically for security professionals in regulated industries</span></label>
+    <label><input type="radio" name="q112" value="D"> <span class="opttext"><b>D.</b> It was originally planned for Florida only but is now practiced across the United States because of its general nature and thoroughness</span></label>
+  </div>
+</div>
+<div class="question" id="q113">
+  <div class="qline"><span class="qnum">113.</span> <span class="qtext">Does the Florida Good Samaritan Act require people to assist those in medical distress?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q113" value="A"> <span class="opttext"><b>A.</b> Yes, all citizens are required to assist anyone in medical distress</span></label>
+    <label><input type="radio" name="q113" value="B"> <span class="opttext"><b>B.</b> Yes, but only licensed security officers are required to assist</span></label>
+    <label><input type="radio" name="q113" value="C"> <span class="opttext"><b>C.</b> Yes, it requires assistance only when the person is in immediate danger of death</span></label>
+    <label><input type="radio" name="q113" value="D"> <span class="opttext"><b>D.</b> No, the law does not necessarily require people to assist or aid people in distress or those facing medical emergencies</span></label>
+  </div>
+</div>
+<div class="question" id="q114">
+  <div class="qline"><span class="qnum">114.</span> <span class="qtext">What does the universal precautions principle require regarding bodily fluids?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q114" value="A"> <span class="opttext"><b>A.</b> Only blood needs to be treated as potentially infectious</span></label>
+    <label><input type="radio" name="q114" value="B"> <span class="opttext"><b>B.</b> Bodily fluids should be treated as infectious only if the person appears ill</span></label>
+    <label><input type="radio" name="q114" value="C"> <span class="opttext"><b>C.</b> Treat all bodily fluids as potentially infectious</span></label>
+    <label><input type="radio" name="q114" value="D"> <span class="opttext"><b>D.</b> Only fluids from unconscious persons are considered potentially infectious</span></label>
+  </div>
+</div>
+<div class="question" id="q115">
+  <div class="qline"><span class="qnum">115.</span> <span class="qtext">According to universal precautions, what should security officers use when contact with blood or bodily fluids is possible?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q115" value="A"> <span class="opttext"><b>A.</b> A full hazmat suit and respirator</span></label>
+    <label><input type="radio" name="q115" value="B"> <span class="opttext"><b>B.</b> Gloves or barriers if available</span></label>
+    <label><input type="radio" name="q115" value="C"> <span class="opttext"><b>C.</b> Only paper towels or cloth material</span></label>
+    <label><input type="radio" name="q115" value="D"> <span class="opttext"><b>D.</b> Any available personal protective equipment regardless of type</span></label>
+  </div>
+</div>
+<div class="question" id="q116">
+  <div class="qline"><span class="qnum">116.</span> <span class="qtext">According to universal precautions, what must be done immediately after an incident involving bodily fluids?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q116" value="A"> <span class="opttext"><b>A.</b> File an incident report with the supervisor</span></label>
+    <label><input type="radio" name="q116" value="B"> <span class="opttext"><b>B.</b> Seek immediate medical attention regardless of exposure</span></label>
+    <label><input type="radio" name="q116" value="C"> <span class="opttext"><b>C.</b> Wash hands immediately after the incident</span></label>
+    <label><input type="radio" name="q116" value="D"> <span class="opttext"><b>D.</b> Dispose of all clothing worn during the incident</span></label>
+  </div>
+</div>
+<div class="question" id="q117">
+  <div class="qline"><span class="qnum">117.</span> <span class="qtext">Which symptoms indicate low blood sugar in a diabetic emergency?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q117" value="A"> <span class="opttext"><b>A.</b> Thirst, frequent urination, fruity breath, nausea</span></label>
+    <label><input type="radio" name="q117" value="B"> <span class="opttext"><b>B.</b> Rapid breathing, chest pain, elevated heart rate</span></label>
+    <label><input type="radio" name="q117" value="C"> <span class="opttext"><b>C.</b> Unconsciousness, pale skin, and cold sweat</span></label>
+    <label><input type="radio" name="q117" value="D"> <span class="opttext"><b>D.</b> Shaking, sweating, confusion, irritability</span></label>
+  </div>
+</div>
+<div class="question" id="q118">
+  <div class="qline"><span class="qnum">118.</span> <span class="qtext">Which symptoms indicate high blood sugar in a diabetic emergency?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q118" value="A"> <span class="opttext"><b>A.</b> Shaking, sweating, confusion, and irritability</span></label>
+    <label><input type="radio" name="q118" value="B"> <span class="opttext"><b>B.</b> Rapid heart rate and chest pain</span></label>
+    <label><input type="radio" name="q118" value="C"> <span class="opttext"><b>C.</b> Thirst, frequent urination, fruity breath, and nausea</span></label>
+    <label><input type="radio" name="q118" value="D"> <span class="opttext"><b>D.</b> Fever, chills, and difficulty breathing</span></label>
+  </div>
+</div>
+<div class="question" id="q119">
+  <div class="qline"><span class="qnum">119.</span> <span class="qtext">What should a security officer do first if they are alone when responding to a medical emergency?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q119" value="A"> <span class="opttext"><b>A.</b> Begin CPR immediately before calling for help</span></label>
+    <label><input type="radio" name="q119" value="B"> <span class="opttext"><b>B.</b> Notify the supervisor before calling 911</span></label>
+    <label><input type="radio" name="q119" value="C"> <span class="opttext"><b>C.</b> Call 911 immediately and put the phone on speaker</span></label>
+    <label><input type="radio" name="q119" value="D"> <span class="opttext"><b>D.</b> Attempt to drive the person to the nearest hospital</span></label>
+  </div>
+</div>
+<div class="question" id="q120">
+  <div class="qline"><span class="qnum">120.</span> <span class="qtext">When others are present during a medical emergency, what tasks should be assigned?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q120" value="A"> <span class="opttext"><b>A.</b> One person to record the incident and two people to assist the victim</span></label>
+    <label><input type="radio" name="q120" value="B"> <span class="opttext"><b>B.</b> Two people to provide CPR while one person calls for help</span></label>
+    <label><input type="radio" name="q120" value="C"> <span class="opttext"><b>C.</b> One person to notify management and one person to secure the area</span></label>
+    <label><input type="radio" name="q120" value="D"> <span class="opttext"><b>D.</b> One person to call 911 and one person to control crowds and guide EMS</span></label>
+  </div>
+</div>
+<div class="question" id="q121">
+  <div class="qline"><span class="qnum">121.</span> <span class="qtext">What level of AED training does the unarmed security officer section provide?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q121" value="A"> <span class="opttext"><b>A.</b> Full certification training in AED operation</span></label>
+    <label><input type="radio" name="q121" value="B"> <span class="opttext"><b>B.</b> Advanced medical training for emergency responders</span></label>
+    <label><input type="radio" name="q121" value="C"> <span class="opttext"><b>C.</b> Awareness-level information</span></label>
+    <label><input type="radio" name="q121" value="D"> <span class="opttext"><b>D.</b> Hands-on clinical training equivalent to EMT certification</span></label>
+  </div>
+</div>
+<div class="question" id="q122">
+  <div class="qline"><span class="qnum">122.</span> <span class="qtext">What do AED use and CPR skills require according to the manual?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q122" value="A"> <span class="opttext"><b>A.</b> Only completion of an online awareness course</span></label>
+    <label><input type="radio" name="q122" value="B"> <span class="opttext"><b>B.</b> Hands-on training and certification</span></label>
+    <label><input type="radio" name="q122" value="C"> <span class="opttext"><b>C.</b> A Class D security license with medical endorsement</span></label>
+    <label><input type="radio" name="q122" value="D"> <span class="opttext"><b>D.</b> Annual written exams administered by FDACS</span></label>
+  </div>
+</div>
+<div class="question" id="q123">
+  <div class="qline"><span class="qnum">123.</span> <span class="qtext">When using an AED in a wet environment, what should be done first?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q123" value="A"> <span class="opttext"><b>A.</b> Proceed with AED use regardless of water present</span></label>
+    <label><input type="radio" name="q123" value="B"> <span class="opttext"><b>B.</b> Wait for a medical professional before attempting AED use</span></label>
+    <label><input type="radio" name="q123" value="C"> <span class="opttext"><b>C.</b> Apply additional conductive gel before attaching pads</span></label>
+    <label><input type="radio" name="q123" value="D"> <span class="opttext"><b>D.</b> Move the person away from standing water if safe</span></label>
+  </div>
+</div>
+<div class="question" id="q124">
+  <div class="qline"><span class="qnum">124.</span> <span class="qtext">What does the bloodborne pathogens section provide for unarmed security officers?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q124" value="A"> <span class="opttext"><b>A.</b> Full certification in bloodborne pathogen decontamination</span></label>
+    <label><input type="radio" name="q124" value="B"> <span class="opttext"><b>B.</b> Advanced training in hazardous materials handling</span></label>
+    <label><input type="radio" name="q124" value="C"> <span class="opttext"><b>C.</b> Awareness-level information that does not certify officers in bloodborne pathogen response</span></label>
+    <label><input type="radio" name="q124" value="D"> <span class="opttext"><b>D.</b> A complete medical training program for emergency situations</span></label>
+  </div>
+</div>
+<div class="question" id="q125">
+  <div class="qline"><span class="qnum">125.</span> <span class="qtext">What must be documented after a medical emergency?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q125" value="A"> <span class="opttext"><b>A.</b> Only the names and contact information of witnesses present</span></label>
+    <label><input type="radio" name="q125" value="B"> <span class="opttext"><b>B.</b> Only the actions taken by the security officer during the response</span></label>
+    <label><input type="radio" name="q125" value="C"> <span class="opttext"><b>C.</b> The names of all security personnel who responded to the incident</span></label>
+    <label><input type="radio" name="q125" value="D"> <span class="opttext"><b>D.</b> The time the emergency was discovered, the time 911 was called, and observations including symptoms, behavior, and injuries</span></label>
+  </div>
+</div>
+<div class="question" id="q126">
+  <div class="qline"><span class="qnum">126.</span> <span class="qtext">What is the first precaution regarding blood-borne pathogen exposure?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q126" value="A"> <span class="opttext"><b>A.</b> Call 911 before taking any other action</span></label>
+    <label><input type="radio" name="q126" value="B"> <span class="opttext"><b>B.</b> Avoid direct contact with blood or fluids</span></label>
+    <label><input type="radio" name="q126" value="C"> <span class="opttext"><b>C.</b> Remove contaminated clothing before assisting the victim</span></label>
+    <label><input type="radio" name="q126" value="D"> <span class="opttext"><b>D.</b> Administer first aid regardless of potential exposure risk</span></label>
+  </div>
+</div>
+<div class="question" id="q127">
+  <div class="qline"><span class="qnum">127.</span> <span class="qtext">When applying AED pads in a wet environment, what must be done before placement?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q127" value="A"> <span class="opttext"><b>A.</b> Remove all clothing from the upper body</span></label>
+    <label><input type="radio" name="q127" value="B"> <span class="opttext"><b>B.</b> Apply additional conductive gel before attaching pads</span></label>
+    <label><input type="radio" name="q127" value="C"> <span class="opttext"><b>C.</b> Wait until the person is completely dry before using the AED</span></label>
+    <label><input type="radio" name="q127" value="D"> <span class="opttext"><b>D.</b> Dry the chest before pad placement</span></label>
+  </div>
+</div>
+<div class="question" id="q128">
+  <div class="qline"><span class="qnum">128.</span> <span class="qtext">When preparing for EMS arrival at a medical emergency scene, what should security officers do?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q128" value="A"> <span class="opttext"><b>A.</b> Block all building entrances to prevent additional people from entering</span></label>
+    <label><input type="radio" name="q128" value="B"> <span class="opttext"><b>B.</b> Escort EMS directly to the patient without preparation</span></label>
+    <label><input type="radio" name="q128" value="C"> <span class="opttext"><b>C.</b> Direct EMS to meet in the main security office before proceeding</span></label>
+    <label><input type="radio" name="q128" value="D"> <span class="opttext"><b>D.</b> Clear hallways, elevators, and access routes</span></label>
+  </div>
+</div>
+<div class="question" id="q129">
+  <div class="qline"><span class="qnum">129.</span> <span class="qtext">What must be ensured when an AED is being used on a patient?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q129" value="A"> <span class="opttext"><b>A.</b> All available security personnel should be present to assist</span></label>
+    <label><input type="radio" name="q129" value="B"> <span class="opttext"><b>B.</b> Only medical professionals should be within ten feet of the patient</span></label>
+    <label><input type="radio" name="q129" value="C"> <span class="opttext"><b>C.</b> Bystanders must be kept clear</span></label>
+    <label><input type="radio" name="q129" value="D"> <span class="opttext"><b>D.</b> The AED must be tested before use on each patient</span></label>
+  </div>
+</div>
+<div class="question" id="q130">
+  <div class="qline"><span class="qnum">130.</span> <span class="qtext">Which of the following correctly summarizes universal precautions for handling bodily fluids?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q130" value="A"> <span class="opttext"><b>A.</b> Only visible blood requires protective measures</span></label>
+    <label><input type="radio" name="q130" value="B"> <span class="opttext"><b>B.</b> Universal precautions only apply when the person is known to be ill</span></label>
+    <label><input type="radio" name="q130" value="C"> <span class="opttext"><b>C.</b> Protective measures are only required when assisting unconscious persons</span></label>
+    <label><input type="radio" name="q130" value="D"> <span class="opttext"><b>D.</b> Treat all bodily fluids as potentially infectious, avoid direct contact, use gloves or barriers if available, and wash hands immediately after the incident</span></label>
+  </div>
+</div>
+<div class="chapter-header">TERRORISM</div>
+<div class="chapter-sub">Q131–Q141 (11 questions)</div>
+<div class="question" id="q131">
+  <div class="qline"><span class="qnum">131.</span> <span class="qtext">What does the terrorism section provide for unarmed security officers in Florida?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q131" value="A"> <span class="opttext"><b>A.</b> Full certification in counterterrorism operations</span></label>
+    <label><input type="radio" name="q131" value="B"> <span class="opttext"><b>B.</b> Advanced training in intelligence gathering and tactical response</span></label>
+    <label><input type="radio" name="q131" value="C"> <span class="opttext"><b>C.</b> Awareness-level information; it does not certify students in counterterrorism operations, intelligence gathering, or tactical response</span></label>
+    <label><input type="radio" name="q131" value="D"> <span class="opttext"><b>D.</b> A complete curriculum in emergency response for terrorist incidents</span></label>
+  </div>
+</div>
+<div class="question" id="q132">
+  <div class="qline"><span class="qnum">132.</span> <span class="qtext">What must unarmed security officers follow regarding terrorism threats?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q132" value="A"> <span class="opttext"><b>A.</b> They must follow federal counterterrorism protocols exclusively</span></label>
+    <label><input type="radio" name="q132" value="B"> <span class="opttext"><b>B.</b> They must follow the incident command structure set up by law enforcement</span></label>
+    <label><input type="radio" name="q132" value="C"> <span class="opttext"><b>C.</b> They must follow instructions from the nearest federal law enforcement agency</span></label>
+    <label><input type="radio" name="q132" value="D"> <span class="opttext"><b>D.</b> Site post orders and emergency plans, Florida law, and agency policy</span></label>
+  </div>
+</div>
+<div class="question" id="q133">
+  <div class="qline"><span class="qnum">133.</span> <span class="qtext">What is the recommended strategy for unarmed security officers regarding terrorism threats?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q133" value="A"> <span class="opttext"><b>A.</b> Tactical engagement to neutralize threats immediately</span></label>
+    <label><input type="radio" name="q133" value="B"> <span class="opttext"><b>B.</b> Intelligence gathering and suspect identification</span></label>
+    <label><input type="radio" name="q133" value="C"> <span class="opttext"><b>C.</b> Active pursuit of suspicious individuals until law enforcement arrives</span></label>
+    <label><input type="radio" name="q133" value="D"> <span class="opttext"><b>D.</b> A defensive strategy focused on observe/report, scene control, and life safety—not tactical engagement</span></label>
+  </div>
+</div>
+<div class="question" id="q134">
+  <div class="qline"><span class="qnum">134.</span> <span class="qtext">According to the DHS &quot;If You See Something, Say Something&quot; program, what are unarmed security officers&#x27; responsibilities?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q134" value="A"> <span class="opttext"><b>A.</b> To investigate and detain suspicious individuals</span></label>
+    <label><input type="radio" name="q134" value="B"> <span class="opttext"><b>B.</b> To report only confirmed terrorist threats to law enforcement</span></label>
+    <label><input type="radio" name="q134" value="C"> <span class="opttext"><b>C.</b> To conduct surveillance operations on suspicious individuals</span></label>
+    <label><input type="radio" name="q134" value="D"> <span class="opttext"><b>D.</b> To observe, document, report, and protect life</span></label>
+  </div>
+</div>
+<div class="question" id="q135">
+  <div class="qline"><span class="qnum">135.</span> <span class="qtext">When following DHS reporting protocols, whose directions must security officers follow during an incident?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q135" value="A"> <span class="opttext"><b>A.</b> Only their immediate supervisor and agency management</span></label>
+    <label><input type="radio" name="q135" value="B"> <span class="opttext"><b>B.</b> Only federal law enforcement agencies</span></label>
+    <label><input type="radio" name="q135" value="C"> <span class="opttext"><b>C.</b> Directions from law enforcement and emergency responders</span></label>
+    <label><input type="radio" name="q135" value="D"> <span class="opttext"><b>D.</b> Only the building owner or facility manager</span></label>
+  </div>
+</div>
+<div class="question" id="q136">
+  <div class="qline"><span class="qnum">136.</span> <span class="qtext">What should security officers report as potential indicators of a cyberterrorism incident?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q136" value="A"> <span class="opttext"><b>A.</b> All visitor complaints and access requests</span></label>
+    <label><input type="radio" name="q136" value="B"> <span class="opttext"><b>B.</b> Only confirmed unauthorized access attempts</span></label>
+    <label><input type="radio" name="q136" value="C"> <span class="opttext"><b>C.</b> Only incidents involving direct physical threats</span></label>
+    <label><input type="radio" name="q136" value="D"> <span class="opttext"><b>D.</b> System failures, unusual alarms, doors unlocking unexpectedly, camera outages, or suspicious requests for passwords/access</span></label>
+  </div>
+</div>
+<div class="question" id="q137">
+  <div class="qline"><span class="qnum">137.</span> <span class="qtext">What systems may be targeted in a cyberterrorism incident?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q137" value="A"> <span class="opttext"><b>A.</b> Only financial systems and banking infrastructure</span></label>
+    <label><input type="radio" name="q137" value="B"> <span class="opttext"><b>B.</b> Access control systems, cameras and monitoring systems, building operations, and sensitive data</span></label>
+    <label><input type="radio" name="q137" value="C"> <span class="opttext"><b>C.</b> Only communication systems and social media platforms</span></label>
+    <label><input type="radio" name="q137" value="D"> <span class="opttext"><b>D.</b> Only government databases and military infrastructure</span></label>
+  </div>
+</div>
+<div class="question" id="q138">
+  <div class="qline"><span class="qnum">138.</span> <span class="qtext">During a terrorist attack, what is the primary role of an unarmed security officer?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q138" value="A"> <span class="opttext"><b>A.</b> To engage the attacker using available defensive weapons</span></label>
+    <label><input type="radio" name="q138" value="B"> <span class="opttext"><b>B.</b> To coordinate with federal law enforcement before taking any action</span></label>
+    <label><input type="radio" name="q138" value="C"> <span class="opttext"><b>C.</b> To preserve evidence at the scene for law enforcement investigation</span></label>
+    <label><input type="radio" name="q138" value="D"> <span class="opttext"><b>D.</b> To protect life through evacuating/sheltering, controlling access, and communicating</span></label>
+  </div>
+</div>
+<div class="question" id="q139">
+  <div class="qline"><span class="qnum">139.</span> <span class="qtext">What should security officers do when encountering unknown substances that may be hazardous?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q139" value="A"> <span class="opttext"><b>A.</b> Move the substance to a secure location for later identification</span></label>
+    <label><input type="radio" name="q139" value="B"> <span class="opttext"><b>B.</b> Attempt to identify the substance using available resources</span></label>
+    <label><input type="radio" name="q139" value="C"> <span class="opttext"><b>C.</b> Do not touch unknown substances; notify supervision and call 911</span></label>
+    <label><input type="radio" name="q139" value="D"> <span class="opttext"><b>D.</b> Seal the area and wait for law enforcement without notifying supervision</span></label>
+  </div>
+</div>
+<div class="question" id="q140">
+  <div class="qline"><span class="qnum">140.</span> <span class="qtext">What actions does the CBRNE section specifically NOT authorize for unarmed security officers?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q140" value="A"> <span class="opttext"><b>A.</b> Observing and reporting suspicious activity</span></label>
+    <label><input type="radio" name="q140" value="B"> <span class="opttext"><b>B.</b> Controlling access to an incident scene</span></label>
+    <label><input type="radio" name="q140" value="C"> <span class="opttext"><b>C.</b> Counterterrorism operations, bomb tech actions, hazardous materials response, or tactical engagement</span></label>
+    <label><input type="radio" name="q140" value="D"> <span class="opttext"><b>D.</b> Communicating with law enforcement and emergency responders</span></label>
+  </div>
+</div>
+<div class="question" id="q141">
+  <div class="qline"><span class="qnum">141.</span> <span class="qtext">Following a terrorist incident, what should security officers do regarding the scene?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q141" value="A"> <span class="opttext"><b>A.</b> Immediately begin cleaning the area to restore normal operations</span></label>
+    <label><input type="radio" name="q141" value="B"> <span class="opttext"><b>B.</b> Allow authorized personnel to re-enter the scene after 30 minutes</span></label>
+    <label><input type="radio" name="q141" value="C"> <span class="opttext"><b>C.</b> Document the scene and immediately release it to the public</span></label>
+    <label><input type="radio" name="q141" value="D"> <span class="opttext"><b>D.</b> Preserve the scene and keep people from re-entering</span></label>
+  </div>
+</div>
+<div class="chapter-header">EVENT SECURITY AND SPECIAL ASSIGNMENTS</div>
+<div class="chapter-sub">Q142–Q145 (4 questions)</div>
+<div class="question" id="q142">
+  <div class="qline"><span class="qnum">142.</span> <span class="qtext">What does effective event security require according to section 15.0?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q142" value="A"> <span class="opttext"><b>A.</b> A minimum of three armed security officers per event</span></label>
+    <label><input type="radio" name="q142" value="B"> <span class="opttext"><b>B.</b> Mandatory law enforcement presence at all public events</span></label>
+    <label><input type="radio" name="q142" value="C"> <span class="opttext"><b>C.</b> Electronic surveillance systems at all access points</span></label>
+    <label><input type="radio" name="q142" value="D"> <span class="opttext"><b>D.</b> Planning, visibility, and readiness to respond to emergencies</span></label>
+  </div>
+</div>
+<div class="question" id="q143">
+  <div class="qline"><span class="qnum">143.</span> <span class="qtext">What do yield signs indicate to drivers according to section 15.1?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q143" value="A"> <span class="opttext"><b>A.</b> That drivers must stop completely before proceeding</span></label>
+    <label><input type="radio" name="q143" value="B"> <span class="opttext"><b>B.</b> That drivers must yield to oncoming traffic or pedestrians and slow down and be prepared to stop if necessary</span></label>
+    <label><input type="radio" name="q143" value="C"> <span class="opttext"><b>C.</b> That the road ahead is closed to all vehicle traffic</span></label>
+    <label><input type="radio" name="q143" value="D"> <span class="opttext"><b>D.</b> That the speed limit is reduced in the designated area</span></label>
+  </div>
+</div>
+<div class="question" id="q144">
+  <div class="qline"><span class="qnum">144.</span> <span class="qtext">How long may detention of an unruly individual at an event last?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q144" value="A"> <span class="opttext"><b>A.</b> Up to 24 hours until the facility manager approves release</span></label>
+    <label><input type="radio" name="q144" value="B"> <span class="opttext"><b>B.</b> Only until law enforcement arrives and takes over</span></label>
+    <label><input type="radio" name="q144" value="C"> <span class="opttext"><b>C.</b> Indefinitely until a formal trespass notice is issued</span></label>
+    <label><input type="radio" name="q144" value="D"> <span class="opttext"><b>D.</b> Only until the event ends unless law enforcement is notified</span></label>
+  </div>
+</div>
+<div class="question" id="q145">
+  <div class="qline"><span class="qnum">145.</span> <span class="qtext">During a labor strike or lockout, when may security guards be required to help resolve the situation?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q145" value="A"> <span class="opttext"><b>A.</b> Whenever a union member is present on the property</span></label>
+    <label><input type="radio" name="q145" value="B"> <span class="opttext"><b>B.</b> When there is a danger of violence or property damage</span></label>
+    <label><input type="radio" name="q145" value="C"> <span class="opttext"><b>C.</b> Automatically whenever a strike or lockout is declared</span></label>
+    <label><input type="radio" name="q145" value="D"> <span class="opttext"><b>D.</b> Only when specifically authorized by the NLRB</span></label>
+  </div>
+</div>
+<div class="chapter-header">COMMUNICATIONS SYSTEMS</div>
+<div class="chapter-sub">Q146–Q149 (4 questions)</div>
+<div class="question" id="q146">
+  <div class="qline"><span class="qnum">146.</span> <span class="qtext">What role do communication systems play in maintaining security according to section 16.0?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q146" value="A"> <span class="opttext"><b>A.</b> A supplementary role that supports but does not directly affect security operations</span></label>
+    <label><input type="radio" name="q146" value="B"> <span class="opttext"><b>B.</b> An administrative role focused on record-keeping only</span></label>
+    <label><input type="radio" name="q146" value="C"> <span class="opttext"><b>C.</b> A vital role in maintaining safety and security</span></label>
+    <label><input type="radio" name="q146" value="D"> <span class="opttext"><b>D.</b> A limited role restricted to emergency situations only</span></label>
+  </div>
+</div>
+<div class="question" id="q147">
+  <div class="qline"><span class="qnum">147.</span> <span class="qtext">What characteristics must security communication systems have?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q147" value="A"> <span class="opttext"><b>A.</b> They must be low-cost and easy to replace</span></label>
+    <label><input type="radio" name="q147" value="B"> <span class="opttext"><b>B.</b> They must be accessible to the public at all times</span></label>
+    <label><input type="radio" name="q147" value="C"> <span class="opttext"><b>C.</b> They must be reliable and robust so they can withstand attacks</span></label>
+    <label><input type="radio" name="q147" value="D"> <span class="opttext"><b>D.</b> They must be operated exclusively by law enforcement personnel</span></label>
+  </div>
+</div>
+<div class="question" id="q148">
+  <div class="qline"><span class="qnum">148.</span> <span class="qtext">What is the primary difference between PAS systems and intercoms in security use?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q148" value="A"> <span class="opttext"><b>A.</b> PAS systems are for internal use while intercoms are for public communication</span></label>
+    <label><input type="radio" name="q148" value="B"> <span class="opttext"><b>B.</b> PAS systems are typically used to make announcements while intercoms are typically used for two-way communication between security personnel</span></label>
+    <label><input type="radio" name="q148" value="C"> <span class="opttext"><b>C.</b> PAS systems are used only outdoors while intercoms are used only indoors</span></label>
+    <label><input type="radio" name="q148" value="D"> <span class="opttext"><b>D.</b> PAS systems require law enforcement authorization while intercoms do not</span></label>
+  </div>
+</div>
+<div class="question" id="q149">
+  <div class="qline"><span class="qnum">149.</span> <span class="qtext">What does the acronym ICAO stand for?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q149" value="A"> <span class="opttext"><b>A.</b> International Criminal Affairs Organization</span></label>
+    <label><input type="radio" name="q149" value="B"> <span class="opttext"><b>B.</b> International Communications and Access Operations</span></label>
+    <label><input type="radio" name="q149" value="C"> <span class="opttext"><b>C.</b> Interagency Communications and Alarm Operations</span></label>
+    <label><input type="radio" name="q149" value="D"> <span class="opttext"><b>D.</b> International Civil Aviation Organization</span></label>
+  </div>
+</div>
+<div class="chapter-header">SPECIAL ISSUES</div>
+<div class="chapter-sub">Q150–Q166 (17 questions)</div>
+<div class="question" id="q150">
+  <div class="qline"><span class="qnum">150.</span> <span class="qtext">According to section 17.1, with what types of people do security officers routinely interact?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q150" value="A"> <span class="opttext"><b>A.</b> Only individuals who have committed criminal violations</span></label>
+    <label><input type="radio" name="q150" value="B"> <span class="opttext"><b>B.</b> Only persons of interest identified by law enforcement</span></label>
+    <label><input type="radio" name="q150" value="C"> <span class="opttext"><b>C.</b> Primarily authorized personnel and contracted vendors</span></label>
+    <label><input type="radio" name="q150" value="D"> <span class="opttext"><b>D.</b> People who are upset, confused, intoxicated, frightened, manipulative, mentally unwell, or simply having a bad day</span></label>
+  </div>
+</div>
+<div class="question" id="q151">
+  <div class="qline"><span class="qnum">151.</span> <span class="qtext">What is the job of a security officer when dealing with difficult or agitated individuals?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q151" value="A"> <span class="opttext"><b>A.</b> To immediately call law enforcement for any non-compliant person</span></label>
+    <label><input type="radio" name="q151" value="B"> <span class="opttext"><b>B.</b> To physically restrain anyone who appears agitated or threatening</span></label>
+    <label><input type="radio" name="q151" value="C"> <span class="opttext"><b>C.</b> To document all unusual behavior and report it to supervisors only</span></label>
+    <label><input type="radio" name="q151" value="D"> <span class="opttext"><b>D.</b> To keep the environment safe while using professional communication to reduce tension, prevent escalation, and gain voluntary compliance whenever possible</span></label>
+  </div>
+</div>
+<div class="question" id="q152">
+  <div class="qline"><span class="qnum">152.</span> <span class="qtext">What is required of security officers when interacting with persons with disabilities?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q152" value="A"> <span class="opttext"><b>A.</b> Specialized training beyond the standard Class D curriculum</span></label>
+    <label><input type="radio" name="q152" value="B"> <span class="opttext"><b>B.</b> Law enforcement notification before interacting with disabled individuals</span></label>
+    <label><input type="radio" name="q152" value="C"> <span class="opttext"><b>C.</b> Providing the same level of service, safety, and respect to everyone</span></label>
+    <label><input type="radio" name="q152" value="D"> <span class="opttext"><b>D.</b> Supervisory approval before initiating any contact</span></label>
+  </div>
+</div>
+<div class="question" id="q153">
+  <div class="qline"><span class="qnum">153.</span> <span class="qtext">What is the primary principle when interacting with persons with disabilities?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q153" value="A"> <span class="opttext"><b>A.</b> Seek medical assistance before attempting communication</span></label>
+    <label><input type="radio" name="q153" value="B"> <span class="opttext"><b>B.</b> Treat the person with dignity and respect</span></label>
+    <label><input type="radio" name="q153" value="C"> <span class="opttext"><b>C.</b> Avoid direct interaction and notify a supervisor immediately</span></label>
+    <label><input type="radio" name="q153" value="D"> <span class="opttext"><b>D.</b> Document the disability type before proceeding</span></label>
+  </div>
+</div>
+<div class="question" id="q154">
+  <div class="qline"><span class="qnum">154.</span> <span class="qtext">How should security officers evaluate risk from juveniles?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q154" value="A"> <span class="opttext"><b>A.</b> Juveniles should be treated with less scrutiny than adults due to their age</span></label>
+    <label><input type="radio" name="q154" value="B"> <span class="opttext"><b>B.</b> Juveniles should only be approached when law enforcement is present</span></label>
+    <label><input type="radio" name="q154" value="C"> <span class="opttext"><b>C.</b> Do not assume a juvenile is harmless; evaluate behavior and risk the same way as with an adult, while keeping communication professional and age-appropriate</span></label>
+    <label><input type="radio" name="q154" value="D"> <span class="opttext"><b>D.</b> Only supervisors may make risk assessments involving juveniles</span></label>
+  </div>
+</div>
+<div class="question" id="q155">
+  <div class="qline"><span class="qnum">155.</span> <span class="qtext">Which of the following are behavioral indicators of possible substance use?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q155" value="A"> <span class="opttext"><b>A.</b> Increased productivity, heightened focus, and improved communication</span></label>
+    <label><input type="radio" name="q155" value="B"> <span class="opttext"><b>B.</b> Strict adherence to post orders and heightened alertness</span></label>
+    <label><input type="radio" name="q155" value="C"> <span class="opttext"><b>C.</b> Irritability, agitation, anxiety, paranoia, confusion, poor focus, impulsivity, risky choices, and unusual drowsiness or nodding off</span></label>
+    <label><input type="radio" name="q155" value="D"> <span class="opttext"><b>D.</b> Professional demeanor and consistent performance</span></label>
+  </div>
+</div>
+<div class="question" id="q156">
+  <div class="qline"><span class="qnum">156.</span> <span class="qtext">Which performance changes may indicate substance use issues?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q156" value="A"> <span class="opttext"><b>A.</b> Improved attendance and decreased absenteeism</span></label>
+    <label><input type="radio" name="q156" value="B"> <span class="opttext"><b>B.</b> Increased productivity and faster completion of assignments</span></label>
+    <label><input type="radio" name="q156" value="C"> <span class="opttext"><b>C.</b> Increased mistakes or unsafe acts, accidents/near-misses, absenteeism, and tardiness</span></label>
+    <label><input type="radio" name="q156" value="D"> <span class="opttext"><b>D.</b> Heightened attentiveness and reduced workplace incidents</span></label>
+  </div>
+</div>
+<div class="question" id="q157">
+  <div class="qline"><span class="qnum">157.</span> <span class="qtext">What does workplace violence impact according to section 17.4?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q157" value="A"> <span class="opttext"><b>A.</b> Only the direct victims of the violent incident</span></label>
+    <label><input type="radio" name="q157" value="B"> <span class="opttext"><b>B.</b> Only physical property and financial assets of the organization</span></label>
+    <label><input type="radio" name="q157" value="C"> <span class="opttext"><b>C.</b> Only the security officers directly responding to the incident</span></label>
+    <label><input type="radio" name="q157" value="D"> <span class="opttext"><b>D.</b> Employee safety and morale, customer safety and confidence, productivity, absenteeism, turnover, liability exposure, and reputation</span></label>
+  </div>
+</div>
+<div class="question" id="q158">
+  <div class="qline"><span class="qnum">158.</span> <span class="qtext">Who can commit workplace violence according to section 17.4.1?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q158" value="A"> <span class="opttext"><b>A.</b> Only current employees and their direct supervisors</span></label>
+    <label><input type="radio" name="q158" value="B"> <span class="opttext"><b>B.</b> Only external threats from criminal organizations</span></label>
+    <label><input type="radio" name="q158" value="C"> <span class="opttext"><b>C.</b> Employees, customers/clients, patients/visitors, former employees, and domestic partners or family members who come to the workplace</span></label>
+    <label><input type="radio" name="q158" value="D"> <span class="opttext"><b>D.</b> Only individuals who have been issued a trespass notice</span></label>
+  </div>
+</div>
+<div class="question" id="q159">
+  <div class="qline"><span class="qnum">159.</span> <span class="qtext">What is the first action to take if you hear gunshots and can safely evacuate?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q159" value="A"> <span class="opttext"><b>A.</b> Shelter in place and wait for law enforcement</span></label>
+    <label><input type="radio" name="q159" value="B"> <span class="opttext"><b>B.</b> Attempt to locate and confront the active shooter</span></label>
+    <label><input type="radio" name="q159" value="C"> <span class="opttext"><b>C.</b> Notify security supervision before taking any action</span></label>
+    <label><input type="radio" name="q159" value="D"> <span class="opttext"><b>D.</b> Run/evacuate to safety and call law enforcement as soon as possible</span></label>
+  </div>
+</div>
+<div class="question" id="q160">
+  <div class="qline"><span class="qnum">160.</span> <span class="qtext">How is a gang practically defined for security use?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q160" value="A"> <span class="opttext"><b>A.</b> Any group of three or more individuals engaged in illegal activity</span></label>
+    <label><input type="radio" name="q160" value="B"> <span class="opttext"><b>B.</b> A formal criminal organization registered with law enforcement</span></label>
+    <label><input type="radio" name="q160" value="C"> <span class="opttext"><b>C.</b> A group that identifies as a group, engages in a pattern of criminal activity or violence, and maintains territory, influence, or reputation through intimidation</span></label>
+    <label><input type="radio" name="q160" value="D"> <span class="opttext"><b>D.</b> A loose association of individuals without formal organization</span></label>
+  </div>
+</div>
+<div class="question" id="q161">
+  <div class="qline"><span class="qnum">161.</span> <span class="qtext">When documenting a juvenile incident, what information should be included in the report?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q161" value="A"> <span class="opttext"><b>A.</b> Only the juvenile&#x27;s name and the nature of the violation</span></label>
+    <label><input type="radio" name="q161" value="B"> <span class="opttext"><b>B.</b> Only law enforcement case number and incident location</span></label>
+    <label><input type="radio" name="q161" value="C"> <span class="opttext"><b>C.</b> The juvenile&#x27;s school information and parent contact only</span></label>
+    <label><input type="radio" name="q161" value="D"> <span class="opttext"><b>D.</b> What you said and what the juvenile said, witness names, and any notifications made to the supervisor, parent/guardian, or law enforcement</span></label>
+  </div>
+</div>
+<div class="question" id="q162">
+  <div class="qline"><span class="qnum">162.</span> <span class="qtext">When interacting with persons with disabilities, what communication approach should security officers use?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q162" value="A"> <span class="opttext"><b>A.</b> Use the same scripted approach for all interactions regardless of disability</span></label>
+    <label><input type="radio" name="q162" value="B"> <span class="opttext"><b>B.</b> Communication and response methods that work for the person in front of you</span></label>
+    <label><input type="radio" name="q162" value="C"> <span class="opttext"><b>C.</b> Written communication only to avoid misunderstandings</span></label>
+    <label><input type="radio" name="q162" value="D"> <span class="opttext"><b>D.</b> Simplified commands and instructions in all cases</span></label>
+  </div>
+</div>
+<div class="question" id="q163">
+  <div class="qline"><span class="qnum">163.</span> <span class="qtext">Which of the following correctly identifies the four types of workplace violence?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q163" value="A"> <span class="opttext"><b>A.</b> Physical, verbal, written, and electronic</span></label>
+    <label><input type="radio" name="q163" value="B"> <span class="opttext"><b>B.</b> Internal, external, domestic, and criminal</span></label>
+    <label><input type="radio" name="q163" value="C"> <span class="opttext"><b>C.</b> Type I criminal intent, Type II customer/client, Type III worker-on-worker, and Type IV personal relationship/domestic violence</span></label>
+    <label><input type="radio" name="q163" value="D"> <span class="opttext"><b>D.</b> Type A physical, Type B threats, Type C harassment, and Type D stalking</span></label>
+  </div>
+</div>
+<div class="question" id="q164">
+  <div class="qline"><span class="qnum">164.</span> <span class="qtext">In gang terminology, what is a &quot;Set&quot; or &quot;Chapter&quot;?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q164" value="A"> <span class="opttext"><b>A.</b> The founding members of a criminal organization</span></label>
+    <label><input type="radio" name="q164" value="B"> <span class="opttext"><b>B.</b> A local subgroup of a larger gang</span></label>
+    <label><input type="radio" name="q164" value="C"> <span class="opttext"><b>C.</b> A written code of conduct followed by gang members</span></label>
+    <label><input type="radio" name="q164" value="D"> <span class="opttext"><b>D.</b> A formal meeting of gang leadership</span></label>
+  </div>
+</div>
+<div class="question" id="q165">
+  <div class="qline"><span class="qnum">165.</span> <span class="qtext">How should security officers approach risk evaluation when dealing with a juvenile?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q165" value="A"> <span class="opttext"><b>A.</b> Apply reduced scrutiny based on the juvenile&#x27;s age</span></label>
+    <label><input type="radio" name="q165" value="B"> <span class="opttext"><b>B.</b> Contact law enforcement immediately before approaching a juvenile</span></label>
+    <label><input type="radio" name="q165" value="C"> <span class="opttext"><b>C.</b> Evaluate behavior and risk the same way you would with an adult, while keeping your communication professional and age-appropriate</span></label>
+    <label><input type="radio" name="q165" value="D"> <span class="opttext"><b>D.</b> Request supervisory approval before making a risk determination</span></label>
+  </div>
+</div>
+<div class="question" id="q166">
+  <div class="qline"><span class="qnum">166.</span> <span class="qtext">What are common visible indicators of cannabis use?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q166" value="A"> <span class="opttext"><b>A.</b> Pale skin, rapid breathing, and elevated heart rate</span></label>
+    <label><input type="radio" name="q166" value="B"> <span class="opttext"><b>B.</b> Excessive sweating, agitation, and rapid speech</span></label>
+    <label><input type="radio" name="q166" value="C"> <span class="opttext"><b>C.</b> Yellowing of the skin and unusual muscle spasms</span></label>
+    <label><input type="radio" name="q166" value="D"> <span class="opttext"><b>D.</b> Red/bloodshot eyes and relaxed or sluggish movements</span></label>
+  </div>
+</div>
+<div class="chapter-header">INTRODUCTION TO WEAPONS</div>
+<div class="chapter-sub">Q167–Q170 (4 questions)</div>
+<div class="question" id="q167">
+  <div class="qline"><span class="qnum">167.</span> <span class="qtext">What is the purpose of weapons, including less-lethal tools, for security officers?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q167" value="A"> <span class="opttext"><b>A.</b> To demonstrate authority and deter potential criminal activity</span></label>
+    <label><input type="radio" name="q167" value="B"> <span class="opttext"><b>B.</b> To comply with Florida statute requirements for all security officers</span></label>
+    <label><input type="radio" name="q167" value="C"> <span class="opttext"><b>C.</b> To replace physical restraint techniques in all security encounters</span></label>
+    <label><input type="radio" name="q167" value="D"> <span class="opttext"><b>D.</b> To help an officer stop unsafe behavior, create time and distance, and regain control while reducing the chance of serious injury or death</span></label>
+  </div>
+</div>
+<div class="question" id="q168">
+  <div class="qline"><span class="qnum">168.</span> <span class="qtext">For unarmed security officers, what is always the priority when responding to a threat?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q168" value="A"> <span class="opttext"><b>A.</b> Physical intervention and restraint techniques</span></label>
+    <label><input type="radio" name="q168" value="B"> <span class="opttext"><b>B.</b> Documentation and reporting of all security incidents</span></label>
+    <label><input type="radio" name="q168" value="C"> <span class="opttext"><b>C.</b> Prevention and deterrence through presence, professionalism, and access control, along with communication</span></label>
+    <label><input type="radio" name="q168" value="D"> <span class="opttext"><b>D.</b> Requesting law enforcement backup before addressing any threat</span></label>
+  </div>
+</div>
+<div class="question" id="q169">
+  <div class="qline"><span class="qnum">169.</span> <span class="qtext">Why is &quot;less-lethal&quot; considered a more accurate term than &quot;non-lethal&quot; for security tools?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q169" value="A"> <span class="opttext"><b>A.</b> Because less-lethal tools are only used by licensed security officers</span></label>
+    <label><input type="radio" name="q169" value="B"> <span class="opttext"><b>B.</b> Because less-lethal is the official term used in Florida statute</span></label>
+    <label><input type="radio" name="q169" value="C"> <span class="opttext"><b>C.</b> Because these tools can still cause serious injury or death depending on how they are used and the subject&#x27;s condition</span></label>
+    <label><input type="radio" name="q169" value="D"> <span class="opttext"><b>D.</b> Because non-lethal tools have been banned by FDACS regulations</span></label>
+  </div>
+</div>
+<div class="question" id="q170">
+  <div class="qline"><span class="qnum">170.</span> <span class="qtext">Which of the following are basic components of a semi-automatic firearm?</span></div>
+  <div class="options">
+    <label><input type="radio" name="q170" value="A"> <span class="opttext"><b>A.</b> Barrel, stock, bolt carrier, and fore-end grip only</span></label>
+    <label><input type="radio" name="q170" value="B"> <span class="opttext"><b>B.</b> Only the barrel, trigger, and magazine</span></label>
+    <label><input type="radio" name="q170" value="C"> <span class="opttext"><b>C.</b> Hammer, cylinder, barrel, and crane</span></label>
+    <label><input type="radio" name="q170" value="D"> <span class="opttext"><b>D.</b> Muzzle, trigger/trigger guard, magazine/magazine well, ejection port, sights, slide stop/slide release, and magazine release</span></label>
+  </div>
+</div>
+
+<div class="submit-area">
+  <button class="submit-btn" type="button" onclick="gradeExam(event)">Submit and Grade Test</button>
+</div>
+</form>
+
+<div id="confirmationBox">
+  <div style="font-size:40pt;color:#1a3a5c;">&#9733;</div>
+  <h2>BLUE STAR SECURITY &amp; TRAINING</h2>
+  <p style="font-size:13pt;margin-bottom:4px;">Florida Class D Final Examination</p>
+  <hr style="margin:16px 0;border-color:#1a3a5c;">
+  <div id="confStudentName" style="font-size:13pt;font-weight:bold;margin-bottom:8px;"></div>
+  <div class="conf-score" id="confScore"></div>
+  <div id="confPassFail"></div>
+  <p style="margin-top:24px;font-size:12pt;">Your examination has been submitted to your instructor for review.<br>You will be contacted with your official results.</p>
+  <p style="margin-top:12px;font-size:11pt;color:#666;">Thank you for completing your training with Blue Star Security &amp; Training.</p>
+</div>
+
+<div class="footer">
+  Blue Star Security &amp; Training &nbsp;|&nbsp; Jacksonville, Florida &nbsp;|&nbsp; info@bluestarfl.com &nbsp;|&nbsp; 904-906-9845<br>
+  Final Examination V4 — FDACS-P-01878 Compliant — &copy; 2026
+</div>
+
+<script>
+(function(){emailjs.init('m2lkWqF4qp0B_8DsF');})();
+
+var ANSWERS = ['B','C','D','B','C','C','C','B','D','B','C','D','C','C','C','B','D','C','D','B','C','B','C','C','C','B','C','B','C','D','B','B','C','C','D','B','D','B','C','C','C','C','C','D','C','C','C','B','B','B','C','B','D','B','C','C','B','B','C','C','C','B','C','C','D','B','C','B','D','B','C','C','C','C','C','B','D','D','D','C','D','C','C','B','C','D','B','C','B','D','C','B','B','C','B','D','D','D','D','C','D','C','C','C','B','C','C','C','C','D','B','D','D','C','B','C','D','C','C','D','C','B','D','C','D','B','D','D','C','D','C','D','D','D','C','D','B','D','C','C','D','D','B','D','B','C','C','B','D','D','D','C','B','C','C','C','D','C','D','C','D','B','C','B','C','D','D','C','C','D'];
+function _ans(n){ return ANSWERS[n-1]; }
+
+var TOTAL = 170;
+
+function gradeExam(e){
+  e.preventDefault();
+  var studentName = (document.getElementById('cover-name')||{}).value || '(Not provided)';
+  var examDate    = (document.getElementById('cover-date')||{}).value || '(Not provided)';
+  var instructor  = (document.getElementById('cover-instructor')||{}).value || '(Not provided)';
+  var classLoc    = (document.getElementById('cover-location')||{}).value || '(Not provided)';
+
+  var correct = 0;
+  var lines = [];
+  lines.push('BLUE STAR SECURITY & TRAINING');
+  lines.push('Florida Class D Final Examination V4 -- Graded Report');
+  lines.push('=====================================');
+  lines.push('Student: ' + studentName);
+  lines.push('Date: ' + examDate);
+  lines.push('Instructor: ' + instructor);
+  lines.push('Location: ' + classLoc);
+  lines.push('');
+
+  for(var i=1; i<=TOTAL; i++){
+    var sel = document.querySelector('input[name="q'+i+'"]:checked');
+    var userAns = sel ? sel.value : '(blank)';
+    var correctAns = _ans(i);
+    var result = (userAns === correctAns) ? 'CORRECT' : 'WRONG';
+    if(userAns === correctAns) correct++;
+    lines.push('Q' + i + ': Student=' + userAns + '  Correct=' + correctAns + '  [' + result + ']');
+  }
+
+  var pct = Math.round((correct / TOTAL) * 100);
+  var pass = pct >= 70;
+  var passFail = pass ? 'PASS' : 'NOT PASSING';
+
+  lines.push('');
+  lines.push('=====================================');
+  lines.push('FINAL SCORE: ' + correct + ' / ' + TOTAL + ' (' + pct + '%) -- ' + passFail);
+  lines.push('Passing threshold: 70% (119 correct)');
+
+  var scoreField = document.getElementById('cover-score');
+  if(scoreField) scoreField.value = correct + ' / ' + TOTAL + ' (' + pct + '%) -- ' + passFail;
+
+  document.getElementById('examForm').style.display = 'none';
+
+  var confBox = document.getElementById('confirmationBox');
+  confBox.style.display = 'block';
+  document.getElementById('confStudentName').textContent = 'Student: ' + studentName;
+  document.getElementById('confScore').textContent = correct + ' / ' + TOTAL + ' (' + pct + '%)';
+  var pfEl = document.getElementById('confPassFail');
+  if(pass){
+    pfEl.className = 'conf-pass';
+    pfEl.innerHTML = '&#10003; PASS &mdash; Congratulations!';
+  } else {
+    pfEl.className = 'conf-fail';
+    pfEl.innerHTML = '&#10007; NOT PASSING &mdash; 70% or higher required';
+  }
+  confBox.scrollIntoView({behavior:'smooth'});
+
+  emailjs.send('service_nowb2jf', 'template_6irmt2j', {
+    student_name: studentName,
+    exam_date: examDate,
+    instructor: instructor,
+    class_location: classLoc,
+    score: correct + ' / ' + TOTAL + ' (' + pct + '%)',
+    pass_fail: passFail,
+    message: lines.join('\n')
+  }).then(function(){
+    console.log('Exam results emailed to instructor.');
+  }, function(err){
+    console.warn('Email send error:', err);
+  });
+}
+</script>
+</body>
+</html>
